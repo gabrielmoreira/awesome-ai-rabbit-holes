@@ -53,6 +53,21 @@ provenance:
         extracted_url: https://github.com/vshulcz/deja-vu
         surrounding_text: "| [deja-vu](https://github.com/vshulcz/deja-vu) | Local searchable memory over the session transcripts 44 coding agents (Claude Code, Codex CLI, Cursor, Gemini CLI, OpenCode, Aider) already write to disk, with MCP tools, hooks, and secret redaction. | ![GitHub Badge](https://img.shields.io/github/stars/vshulcz/deja-vu.svg?style=flat-square) |"
         confidence: high
+    - id: discovery__github__vshulcz__deja-vu__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - Developer Productivity Tools
+        anchor_text: deja-vu
+        extracted_url: https://github.com/vshulcz/deja-vu
+        surrounding_text: "- **[deja-vu](https://github.com/vshulcz/deja-vu)** – Local-first session memory CLI and MCP server that indexes the session transcripts 53 AI coding agents already write to disk (Claude Code, Codex, Cursor, Gemini CLI, Antigravity, OpenCode, Aider, Windsurf, Copilot, and more) into a shared BM25 index, including months of history from before it was installed. Ships native skills, hooks, and plugins in a single Go binary with no LLM calls or accounts. MIT licensed. Install: `brew install deja-vu` or `npx skills add https://github.com/vshulcz/deja-vu`."
+        confidence: high
 metadata:
   github:
     stars: 1120
@@ -89,7 +104,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-11-23T04:13:09.764Z"
+    updated_at: "2026-11-30T04:12:56.222Z"
     cause: null
     next_retry_at: null
   stars:
@@ -98,7 +113,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-11-26T04:11:56.590Z"
+    updated_at: "2026-11-30T04:13:03.156Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

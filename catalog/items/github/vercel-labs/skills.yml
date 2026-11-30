@@ -21,6 +21,36 @@ provenance:
         extracted_url: https://skills.sh
         surrounding_text: 7. [Skills.Sh](https://skills.sh/)
         confidence: high
+    - id: discovery__github__vercel-labs__skills__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: scraped
+        section_path:
+          - MCP Servers and Directories
+        anchor_text: AgentHub
+        extracted_url: https://myagenthub.cn
+        surrounding_text: "- **[AgentHub](https://myagenthub.cn)** – Chinese directory of MCP servers and agent skills with one-click install for Cursor, Claude Code, VS Code, Trae."
+        confidence: high
+    - id: discovery__github__vercel-labs__skills__awesome-list__hellogumbo__awesome-jev
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: hellogumbo/awesome-jev
+        url: https://github.com/hellogumbo/awesome-jev
+        repository: hellogumbo/awesome-jev
+      extraction:
+        mode: scraped
+        section_path:
+          - Browser & computer use
+        anchor_text: site
+        extracted_url: https://skills.sh/ZephyrDeng/ego-jev
+        surrounding_text: "- [ego-jev](https://github.com/ZephyrDeng/ego-jev) ([site](https://skills.sh/ZephyrDeng/ego-jev)) - Jev (TypeSafe System One) inner loop for ego-browser — one ~0.4s typed decision per DOM step instead of an LLM turn. Agent skill for ego lite."
+        confidence: high
 metadata:
   github:
     stars: 32986
@@ -62,7 +92,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-05-12T15:06:19.301Z"
+    updated_at: "2026-11-30T04:12:56.223Z"
     cause: null
     next_retry_at: null
   stars:
@@ -72,7 +102,7 @@ processing:
     next_retry_at: null
   categorize:
     status: skipped
-    updated_at: "2026-11-26T04:11:56.590Z"
+    updated_at: "2026-11-30T04:13:03.156Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

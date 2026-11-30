@@ -1,0 +1,87 @@
+id: github__agent-field__codeaf
+kind: github-repo
+name: agent-field/codeaf
+canonical_url: https://github.com/agent-field/codeaf
+identity:
+  github_repo: agent-field/codeaf
+provenance:
+  discoveries:
+    - id: discovery__github__agent-field__codeaf__awesome-list__bradagi__awesome-cli-coding-agents
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: bradAGI/awesome-cli-coding-agents
+        url: https://github.com/bradagi/awesome-cli-coding-agents
+        repository: bradAGI/awesome-cli-coding-agents
+      extraction:
+        mode: parsed
+        section_path:
+          - Harnesses & orchestration
+          - Orchestrators & autonomous loops
+        anchor_text: CodeAF
+        extracted_url: https://github.com/agent-field/codeaf
+        surrounding_text: "- **[CodeAF](https://github.com/Agent-Field/CodeAF)** `⭐ 833` `[AgentField]` — Open-source software factory for open models, in a single Go binary. One window for every project; a request turns into tasks that each run in their own copy of the repo and land on your branch once the project's checks pass. Built-in specialists for code changes, PR review and security audits, plus a headless `codeaf do --json` mode. DeepSeek, Qwen, GLM, Kimi, MiniMax, Ollama or any OpenAI-compatible endpoint. Apache-2.0."
+        confidence: high
+    - id: discovery__github__agent-field__codeaf__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - Coding Agents
+        anchor_text: CodeAF
+        extracted_url: https://github.com/agent-field/codeaf
+        surrounding_text: "- **[CodeAF](https://github.com/Agent-Field/CodeAF)** – Open-source coding agent for open models that works like a software factory: it splits a request into tasks that run in parallel in their own copies of the repo and merges the ones that pass the project's checks. Single Go binary, Apache-2.0."
+        confidence: high
+metadata:
+  github:
+    stars: null
+    forks: null
+    license: null
+    archived: null
+    full_name: null
+    html_url: null
+    created_at: null
+    pushed_at: null
+    description: null
+    homepage: null
+    topics: null
+    last_checked_at: null
+    readme: null
+insights:
+  summary: null
+  why_it_matters: null
+  mental_damage: null
+  tags: []
+  confidence: null
+curation:
+  status: pending
+  reason: null
+  evidence: []
+placement:
+  primary_category: null
+  section: null
+lifecycle:
+  status: curated
+  reason: null
+processing:
+  discover:
+    status: done
+    updated_at: "2026-11-30T04:12:56.223Z"
+    cause: null
+    next_retry_at: null
+  stars:
+    status: pending
+    updated_at: null
+    cause: null
+  categorize:
+    status: skipped
+    updated_at: "2026-11-30T04:13:03.149Z"
+    cause:
+      type: missing_metadata
+      message: Item is not ready for categorization
+    next_retry_at: null

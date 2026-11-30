@@ -37,6 +37,21 @@ provenance:
         extracted_url: https://github.com/muvon/octomind
         surrounding_text: "| [Octomind](https://github.com/Muvon/octomind) | 106 | Rust | Apache-2.0 | 2026-08 | Model-agnostic runtime with specialist agents |"
         confidence: high
+    - id: discovery__github__muvon__octomind__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - CLI Tools
+        anchor_text: Octomind
+        extracted_url: https://github.com/muvon/octomind
+        surrounding_text: "- **[Octomind](https://github.com/muvon/octomind)** – Open-source CLI coding agent that edits files and runs commands through MCP, with multiple model providers and interactive, piped, or daemon sessions."
+        confidence: high
 metadata:
   github:
     stars: 146
@@ -102,7 +117,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-08-17T04:19:08.741Z"
+    updated_at: "2026-11-30T04:12:56.222Z"
     cause: null
     next_retry_at: null
   stars:
@@ -114,7 +129,7 @@ processing:
     next_retry_at: null
   categorize:
     status: skipped
-    updated_at: "2026-11-26T04:11:56.587Z"
+    updated_at: "2026-11-30T04:13:03.154Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

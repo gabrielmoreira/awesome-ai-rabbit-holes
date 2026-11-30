@@ -53,6 +53,21 @@ provenance:
         extracted_url: https://github.com/firecrawl/firecrawl-mcp-server
         surrounding_text: "-   **[firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server)** [![GitHub stars](https://img.shields.io/github/stars/firecrawl/firecrawl-mcp-server?style=social)](https://github.com/firecrawl/firecrawl-mcp-server): Firecrawl MCP server for web search, scraping, crawling and site mapping, returning clean markdown or structured data."
         confidence: high
+    - id: discovery__github__firecrawl__firecrawl-mcp-server__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - MCP Servers and Directories
+        anchor_text: Firecrawl MCP Server
+        extracted_url: https://github.com/firecrawl/firecrawl-mcp-server
+        surrounding_text: "- **[Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)** – Web search, scrape, crawl and map for AI coding agents. Turns docs and live pages into clean Markdown for Claude Code, Cursor, Codex and any MCP client. Remote endpoint with browser sign-in (`https://mcp.firecrawl.dev/v2/mcp-oauth`) or local via `npx -y firecrawl-mcp`; free tier included. [Documentation](https://docs.firecrawl.dev/mcp-server?utm_source=awesome-ai-coding-tools&utm_medium=integration)."
+        confidence: high
 metadata:
   github:
     stars: 7537
@@ -110,7 +125,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-10-15T04:14:39.161Z"
+    updated_at: "2026-11-30T04:12:56.222Z"
     cause: null
     next_retry_at: null
   stars:
@@ -120,7 +135,7 @@ processing:
     next_retry_at: null
   categorize:
     status: skipped
-    updated_at: "2026-11-26T04:11:56.583Z"
+    updated_at: "2026-11-30T04:13:03.151Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

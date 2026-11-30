@@ -37,6 +37,21 @@ provenance:
         extracted_url: https://github.com/777genius/agent-teams-ai
         surrounding_text: "| [Agent Teams](https://github.com/777genius/agent-teams-ai) | 1,935 | TypeScript | AGPL-3.0 | 2026-08 | Desktop app running coding-agent teams across CLIs |"
         confidence: high
+    - id: discovery__github__777genius__agent-teams-ai__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - Coding Agents
+        anchor_text: Agent Teams
+        extracted_url: https://github.com/777genius/agent-teams-ai
+        surrounding_text: "- **[Agent Teams](https://github.com/777genius/agent-teams-ai)** – Free open-source desktop app for autonomous coding-agent teams across Claude Code, Codex, OpenCode, Cursor, Grok, GitHub Copilot, Kiro, Z.AI, MiniMax, Kimi, 200+ models, and 75+ LLM providers. Give high-level commands while agents handle Kanban tasks, messaging, code review, logs, and approvals."
+        confidence: high
 metadata:
   github:
     stars: 2207
@@ -100,7 +115,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-08-17T04:19:08.740Z"
+    updated_at: "2026-11-30T04:12:56.222Z"
     cause: null
     next_retry_at: null
   stars:
@@ -110,7 +125,7 @@ processing:
     next_retry_at: null
   categorize:
     status: skipped
-    updated_at: "2026-11-26T04:11:56.580Z"
+    updated_at: "2026-11-30T04:13:03.149Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

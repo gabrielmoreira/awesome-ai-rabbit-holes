@@ -22,6 +22,36 @@ provenance:
         extracted_url: https://github.com/orbi-build/orbi
         surrounding_text: "- **[Orbi](https://github.com/orbi-build/orbi)** `⭐ 194` — Unattended loop from a labeled GitHub Issue to a tagged release: claims the Issue, implements in an isolated worktree, then runs a second session with a fresh context that reviews the frozen diff and can block the merge. The merge gate is bound to the reviewed commit, so a later push cannot pass on an earlier verdict. Claude Code, Codex, and other CLI harnesses are interchangeable engines. Docker or systemd. Fair-code."
         confidence: high
+    - id: discovery__github__orbi-build__orbi__awesome-list__tensorchord__awesome-llmops
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: tensorchord/Awesome-LLMOps
+        url: https://github.com/tensorchord/awesome-llmops
+        repository: tensorchord/Awesome-LLMOps
+      extraction:
+        mode: parsed
+        section_path:
+          - Code AI
+        anchor_text: Orbi
+        extracted_url: https://github.com/orbi-build/orbi
+        surrounding_text: "| [Orbi](https://github.com/orbi-build/orbi) | Self-hosted runner that takes a labelled GitHub Issue to a pull request, has a separate review session check the frozen diff against the acceptance criteria, merges only the reviewed head, and publishes the tagged release. Works with any OpenAI-compatible model. | ![GitHub Badge](https://img.shields.io/github/stars/orbi-build/orbi.svg?style=flat-square) |"
+        confidence: high
+    - id: discovery__github__orbi-build__orbi__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - Coding Agents
+        anchor_text: Orbi
+        extracted_url: https://github.com/orbi-build/orbi
+        surrounding_text: "- **[Orbi](https://github.com/orbi-build/orbi)** – Open-source (AGPL-3.0) autonomous delivery runner: label a GitHub Issue `ai-ready` and it implements, has an independent session review the frozen diff, merges only the reviewed commit, and ships a tagged release — unattended."
+        confidence: high
 metadata:
   github:
     stars: 194
@@ -58,7 +88,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.471Z"
+    updated_at: "2026-11-30T04:12:56.223Z"
     cause: null
     next_retry_at: null
   stars:
@@ -67,7 +97,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-11-26T04:11:56.587Z"
+    updated_at: "2026-11-30T04:13:03.154Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

@@ -21,6 +21,37 @@ provenance:
         extracted_url: https://github.com/vizuh/sabi
         surrounding_text: "- [**sabi**](https://github.com/vizuh/sabi) — Adaptive inference scheduling for AI agents — per-round model, effort and provider routing for coding harnesses: a Command Code mod or a local OpenAI-compatible proxy."
         confidence: high
+    - id: discovery__github__vizuh__sabi__awesome-list__bradagi__awesome-cli-coding-agents
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: bradAGI/awesome-cli-coding-agents
+        url: https://github.com/bradagi/awesome-cli-coding-agents
+        repository: bradAGI/awesome-cli-coding-agents
+      extraction:
+        mode: parsed
+        section_path:
+          - Harnesses & orchestration
+          - Agent infrastructure
+        anchor_text: Sabi
+        extracted_url: https://github.com/vizuh/sabi
+        surrounding_text: "- **[Sabi](https://github.com/vizuh/sabi)** `⭐ 18` — Adaptive per-round model routing for coding agents: a local OpenAI-compatible proxy between the harness and its providers that routes each inference round, not each session, by trajectory state — failure evidence to a strong tier, exploration to a cheap one — with an optional fail-open semantic judge for rounds the policy can't classify. Adapters for Claude Code, Codex, OpenCode, Cline and others; `sabi setup`, `sabi serve`. npm `@vizuh/sabi-controller`. MIT."
+        confidence: high
+    - id: discovery__github__vizuh__sabi__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - Coding Agents
+        anchor_text: Sabi
+        extracted_url: https://github.com/vizuh/sabi
+        surrounding_text: "- **[Sabi](https://github.com/vizuh/sabi)** – Open-source (MIT) routing layer that sits between a coding agent and the models it can call, choosing model, reasoning effort and provider per round from trajectory evidence such as tool results, failures and verification instead of pinning the whole task to one model. Ships controller hooks for Claude Code, Codex, OpenCode and Orca, plus a local OpenAI-compatible proxy and a Command Code mod."
+        confidence: high
 metadata:
   github:
     stars: 15
@@ -57,7 +88,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.483Z"
+    updated_at: "2026-11-30T04:12:56.223Z"
     cause: null
     next_retry_at: null
   stars:
@@ -66,7 +97,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-11-26T04:11:56.590Z"
+    updated_at: "2026-11-30T04:13:03.156Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

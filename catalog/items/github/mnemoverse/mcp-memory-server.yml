@@ -38,6 +38,21 @@ provenance:
         extracted_url: https://github.com/mnemoverse/mcp-memory-server
         surrounding_text: "-   **[mnemoverse/mcp-memory-server](https://github.com/mnemoverse/mcp-memory-server)** [![GitHub stars](https://img.shields.io/github/stars/mnemoverse/mcp-memory-server?style=social)](https://github.com/mnemoverse/mcp-memory-server): Persistent memory for AI agents over MCP, with recall re-ranked by feedback on whether a memory helped; hosted remote server with OAuth at https://mcp.mnemoverse.com/mcp, or local `npx -y @mnemoverse/mcp-memory-server` with a key."
         confidence: high
+    - id: discovery__github__mnemoverse__mcp-memory-server__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - MCP Servers and Directories
+        anchor_text: Mnemoverse
+        extracted_url: https://github.com/mnemoverse/mcp-memory-server
+        surrounding_text: "- **[Mnemoverse](https://github.com/mnemoverse/mcp-memory-server)** – Hosted memory for coding agents over MCP. Report that a recalled memory helped or misled, and it re-ranks what comes back next. Shared rooms and a free tier; one key or OAuth across Claude Code, Cursor, VS Code and ChatGPT."
+        confidence: high
 metadata:
   github:
     stars: 25
@@ -74,7 +89,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-28T04:13:54.115Z"
+    updated_at: "2026-11-30T04:12:56.222Z"
     cause: null
     next_retry_at: null
   stars:
@@ -83,7 +98,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-11-26T04:11:56.587Z"
+    updated_at: "2026-11-30T04:13:03.154Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

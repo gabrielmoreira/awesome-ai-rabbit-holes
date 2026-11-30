@@ -37,6 +37,21 @@ provenance:
         extracted_url: https://github.com/raullenchai/rapid-mlx
         surrounding_text: "54. [Rapid-MLX](https://github.com/raullenchai/Rapid-MLX): OpenAI-compatible local LLM inference server for Apple Silicon, 2-4x faster than Ollama."
         confidence: high
+    - id: discovery__github__raullenchai__rapid-mlx__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: scraped
+        section_path:
+          - Local LLM Tools
+        anchor_text: Rapid-MLX
+        extracted_url: https://rapidmlx.com
+        surrounding_text: "- **[Rapid-MLX](https://rapidmlx.com/)** – Run language models on Apple Silicon with OpenAI- and Anthropic-compatible local APIs and tool calling for coding agents."
+        confidence: high
 metadata:
   github:
     stars: 3879
@@ -99,7 +114,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-08-06T05:06:55.628Z"
+    updated_at: "2026-11-30T04:12:56.223Z"
     cause: null
     next_retry_at: null
   stars:
@@ -109,7 +124,7 @@ processing:
     next_retry_at: null
   categorize:
     status: skipped
-    updated_at: "2026-11-26T04:11:56.588Z"
+    updated_at: "2026-11-30T04:13:03.155Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

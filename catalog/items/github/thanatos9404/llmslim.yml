@@ -1,0 +1,102 @@
+id: github__thanatos9404__llmslim
+kind: github-repo
+name: thanatos9404/llmslim
+canonical_url: https://github.com/thanatos9404/llmslim
+identity:
+  github_repo: thanatos9404/llmslim
+provenance:
+  discoveries:
+    - id: discovery__github__thanatos9404__llmslim__awesome-list__mobinx__awesome-mcp-list
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: MobinX/awesome-mcp-list
+        url: https://github.com/mobinx/awesome-mcp-list
+        repository: MobinX/awesome-mcp-list
+      extraction:
+        mode: parsed
+        section_path:
+          - Contributing
+          - 🧠 Knowledge & Memory
+        anchor_text: Thanatos9404/llmslim
+        extracted_url: https://github.com/thanatos9404/llmslim
+        surrounding_text: "-   **[Thanatos9404/llmslim](https://github.com/Thanatos9404/llmslim)** [![GitHub stars](https://img.shields.io/github/stars/Thanatos9404/llmslim?style=social)](https://github.com/Thanatos9404/llmslim): Local stdio memory server for MCP clients that stores messages word for word in SQLite or Postgres and recalls the ones that answer a question within a token budget, with no LLM call."
+        confidence: high
+    - id: discovery__github__thanatos9404__llmslim__awesome-list__tensorchord__awesome-llmops
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: tensorchord/Awesome-LLMOps
+        url: https://github.com/tensorchord/awesome-llmops
+        repository: tensorchord/Awesome-LLMOps
+      extraction:
+        mode: parsed
+        section_path:
+          - Optimizations
+        anchor_text: LLMSlim
+        extracted_url: https://github.com/thanatos9404/llmslim
+        surrounding_text: "| [LLMSlim](https://github.com/Thanatos9404/llmslim) | Open-source context compression for RAG and agents: selects query-relevant units under a hard token budget (lexical, or an optional 22M cross-encoder), with a reproducible benchmark against LLMLingua-2 and LongLLMLingua. | ![GitHub Badge](https://img.shields.io/github/stars/Thanatos9404/llmslim.svg?style=flat-square) |"
+        confidence: high
+    - id: discovery__github__thanatos9404__llmslim__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - MCP Servers and Directories
+        anchor_text: LLMSlim
+        extracted_url: https://github.com/thanatos9404/llmslim
+        surrounding_text: "- **[LLMSlim](https://github.com/Thanatos9404/llmslim)** – Local stdio MCP server that gives coding agents long-term memory with no LLM call, storing messages word for word in SQLite or Postgres and recalling the ones that answer a question within a token budget."
+        confidence: high
+metadata:
+  github:
+    stars: null
+    forks: null
+    license: null
+    archived: null
+    full_name: null
+    html_url: null
+    created_at: null
+    pushed_at: null
+    description: null
+    homepage: null
+    topics: null
+    last_checked_at: null
+    readme: null
+insights:
+  summary: null
+  why_it_matters: null
+  mental_damage: null
+  tags: []
+  confidence: null
+curation:
+  status: pending
+  reason: null
+  evidence: []
+placement:
+  primary_category: null
+  section: null
+lifecycle:
+  status: curated
+  reason: null
+processing:
+  discover:
+    status: done
+    updated_at: "2026-11-30T04:12:56.223Z"
+    cause: null
+    next_retry_at: null
+  stars:
+    status: pending
+    updated_at: null
+    cause: null
+  categorize:
+    status: skipped
+    updated_at: "2026-11-30T04:13:03.156Z"
+    cause:
+      type: missing_metadata
+      message: Item is not ready for categorization
+    next_retry_at: null

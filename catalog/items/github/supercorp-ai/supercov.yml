@@ -99,6 +99,21 @@ provenance:
         extracted_url: https://github.com/supercorp-ai/supercov
         surrounding_text: "- [supercov](https://github.com/supercorp-ai/supercov) - Scores source files so coding agents can prioritize code-quality work."
         confidence: high
+    - id: discovery__github__supercorp-ai__supercov__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - Testing and QA
+        anchor_text: Supercov
+        extracted_url: https://github.com/supercorp-ai/supercov
+        surrounding_text: "- **[Supercov](https://github.com/supercorp-ai/supercov)** – Code quality and test coverage for coding agents: Jev scores each source file so the agent knows what to fix first."
+        confidence: high
 metadata:
   github:
     stars: 143
@@ -135,7 +150,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.370Z"
+    updated_at: "2026-11-30T04:12:56.221Z"
     cause: null
     next_retry_at: null
   stars:
@@ -144,7 +159,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-11-26T04:11:56.589Z"
+    updated_at: "2026-11-30T04:13:03.156Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

@@ -38,6 +38,21 @@ provenance:
         extracted_url: https://github.com/continuum-ai-corp/orcareplay
         surrounding_text: "-   **[Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay)** [![GitHub stars](https://img.shields.io/github/stars/Continuum-AI-Corp/OrcaReplay?style=social)](https://github.com/Continuum-AI-Corp/OrcaReplay): Exposes recorded coding-agent runs so an agent can read what an earlier run really sent, ran and changed, replay it offline with the network off, or fork it from a checkpoint onto a different model."
         confidence: high
+    - id: discovery__github__continuum-ai-corp__orcareplay__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - CLI Tools
+        anchor_text: OrcaReplay
+        extracted_url: https://github.com/continuum-ai-corp/orcareplay
+        surrounding_text: "- **[OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay)** – Records a coding-agent run below the harness — model traffic, shell exit codes, per-turn file changes and MCP calls on one timeline — then replays the recording offline with the network off, or forks it from any checkpoint onto a different model. Works with Claude Code, Codex, opencode, Qwen Code and Cursor. Free, Apache-2.0."
+        confidence: high
 metadata:
   github:
     stars: 272
@@ -96,7 +111,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-17T04:13:23.414Z"
+    updated_at: "2026-11-30T04:12:56.222Z"
     cause: null
     next_retry_at: null
   stars:
@@ -106,7 +121,7 @@ processing:
     next_retry_at: null
   categorize:
     status: skipped
-    updated_at: "2026-11-26T04:11:56.582Z"
+    updated_at: "2026-11-30T04:13:03.150Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

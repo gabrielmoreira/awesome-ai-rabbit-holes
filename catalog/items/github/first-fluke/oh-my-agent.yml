@@ -38,6 +38,21 @@ provenance:
         extracted_url: https://github.com/first-fluke/oh-my-agent
         surrounding_text: "6. [oh-my-agent](https://github.com/first-fluke/oh-my-agent): Vendor-agnostic harness that adds planner, engineer, reviewer and debugger roles to the coding agent you already use (Claude Code, Codex CLI, Cursor and others), from one portable `.agents/` folder."
         confidence: high
+    - id: discovery__github__first-fluke__oh-my-agent__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - CLI Tools
+        anchor_text: oh-my-agent
+        extracted_url: https://github.com/first-fluke/oh-my-agent
+        surrounding_text: "- **[oh-my-agent](https://github.com/first-fluke/oh-my-agent)** – Open-source agent harness that installs into 14 coding-agent runtimes (Claude Code, Codex CLI, Cursor and more), links one `.agents/skills/` folder into each runtime's skill folder, and can run your typecheck, test or lint script in a Stop hook before the agent finishes."
+        confidence: high
 metadata:
   github:
     stars: 1334
@@ -86,7 +101,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-11-19T04:13:45.871Z"
+    updated_at: "2026-11-30T04:12:56.222Z"
     cause: null
     next_retry_at: null
   stars:
@@ -96,7 +111,7 @@ processing:
     next_retry_at: null
   categorize:
     status: skipped
-    updated_at: "2026-11-26T04:11:56.583Z"
+    updated_at: "2026-11-30T04:13:03.151Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

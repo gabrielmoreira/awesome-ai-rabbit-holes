@@ -2655,7 +2655,7 @@ _2400 entries in 11 sections, ranked by stars. Each section opens with its top 3
 
   `mcp` `web-scraping` `automation` `data-extraction` `api-integration`
   </details>
-- **[firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server)** `⭐ 7.5k` `updated ≤90d` An official MCP server implementation that enables LLM clients to perform web searching, scraping, and browser automation via Firecrawl. <details><summary>More about</summary>
+- **[Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)** `⭐ 7.5k` `updated ≤90d` An official MCP server implementation that enables LLM clients to perform web searching, scraping, and browser automation via Firecrawl. <details><summary>More about</summary>
 
   It bridges the gap between static LLM contexts and the live web, allowing agents to scrape structured data and interact with pages directly.
 

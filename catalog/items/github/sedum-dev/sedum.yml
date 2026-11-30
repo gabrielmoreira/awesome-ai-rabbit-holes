@@ -83,6 +83,21 @@ provenance:
         extracted_url: https://github.com/sedum-dev/sedum
         surrounding_text: "- [Sedum](https://github.com/sedum-dev/sedum) - In goal mode Jev picks each next browser action and its target; in authored plain-English test steps it picks the element each step refers to, and for verify claims whether they hold or are contradicted; Playwright performs the action, and code turns the probabilities into a pass, a low-confidence pass or a fail."
         confidence: high
+    - id: discovery__github__sedum-dev__sedum__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-11-30T04:12:56.220Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - Testing and QA
+        anchor_text: Sedum
+        extracted_url: https://github.com/sedum-dev/sedum
+        surrounding_text: "- **[Sedum](https://github.com/sedum-dev/sedum)** – Open-source CLI that runs plain-English browser tests on Playwright and writes Markdown failure reports for coding agents to fix."
+        confidence: high
 metadata:
   github:
     stars: null
@@ -117,7 +132,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-10-08T04:16:14.230Z"
+    updated_at: "2026-11-30T04:12:56.221Z"
     cause: null
     next_retry_at: null
   stars:
@@ -126,7 +141,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-11-26T04:11:56.588Z"
+    updated_at: "2026-11-30T04:13:03.155Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization
