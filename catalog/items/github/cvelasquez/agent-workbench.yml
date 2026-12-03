@@ -22,6 +22,21 @@ provenance:
         extracted_url: https://github.com/cvelasquez/agent-workbench
         surrounding_text: "- **[Agent Workbench](https://github.com/cvelasquez/agent-workbench)** `⭐ 2` — Local web UI that runs the unmodified Claude Code, Codex, OpenCode and Antigravity CLIs in a pseudo-terminal, with tabs that survive a reload, one browsable history for all four, conversation hand-off between CLIs and full-text search. Windows-first, MIT."
         confidence: high
+    - id: discovery__github__cvelasquez__agent-workbench__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-12-03T04:14:40.118Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - Coding Agents
+        anchor_text: Agent Workbench
+        extracted_url: https://github.com/cvelasquez/agent-workbench
+        surrounding_text: "- **[Agent Workbench](https://github.com/cvelasquez/agent-workbench)** – Local, MIT-licensed web UI around the Claude Code, Codex, OpenCode and Antigravity CLIs: runs the unmodified CLI you already have in a pseudo-terminal and adds tabs, one browsable history for all four, conversations as cards, hand-off of a conversation to another CLI and full-text search. No telemetry; never reads credentials."
+        confidence: high
 metadata:
   github:
     stars: 2
@@ -76,7 +91,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.453Z"
+    updated_at: "2026-12-03T04:14:40.120Z"
     cause: null
     next_retry_at: null
   stars:
@@ -86,7 +101,7 @@ processing:
     next_retry_at: null
   categorize:
     status: skipped
-    updated_at: "2026-11-30T04:13:03.151Z"
+    updated_at: "2026-12-03T04:14:47.086Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

@@ -1,0 +1,87 @@
+id: github__clousd-android__clousd-sdk
+kind: github-repo
+name: clousd-android/clousd-sdk
+canonical_url: https://github.com/clousd-android/clousd-sdk
+identity:
+  github_repo: clousd-android/clousd-sdk
+provenance:
+  discoveries:
+    - id: discovery__github__clousd-android__clousd-sdk__awesome-list__mobinx__awesome-mcp-list
+      discovered_at: "2026-12-03T04:14:40.118Z"
+      source:
+        type: awesome-list
+        name: MobinX/awesome-mcp-list
+        url: https://github.com/mobinx/awesome-mcp-list
+        repository: MobinX/awesome-mcp-list
+      extraction:
+        mode: parsed
+        section_path:
+          - Contributing
+          - 📱 Mobile Device Control
+        anchor_text: Clousd-Android/clousd-sdk
+        extracted_url: https://github.com/clousd-android/clousd-sdk
+        surrounding_text: "-   **[Clousd-Android/clousd-sdk](https://github.com/Clousd-Android/clousd-sdk)** [![GitHub stars](https://img.shields.io/github/stars/Clousd-Android/clousd-sdk?style=social)](https://github.com/Clousd-Android/clousd-sdk): Gives AI agents cloud Android phones (150+ device models, Android 12-17) to run tasks on or drive screen by screen."
+        confidence: high
+    - id: discovery__github__clousd-android__clousd-sdk__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-12-03T04:14:40.118Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: scraped
+        section_path:
+          - Testing and QA
+        anchor_text: Clousd
+        extracted_url: https://clousd.com
+        surrounding_text: "- **[Clousd](https://clousd.com/)** – Cloud Android phones for AI agents and app testing, driven through an MCP server or REST API."
+        confidence: high
+metadata:
+  github:
+    stars: null
+    forks: null
+    license: null
+    archived: null
+    full_name: null
+    html_url: null
+    created_at: null
+    pushed_at: null
+    description: null
+    homepage: null
+    topics: null
+    last_checked_at: null
+    readme: null
+insights:
+  summary: null
+  why_it_matters: null
+  mental_damage: null
+  tags: []
+  confidence: null
+curation:
+  status: pending
+  reason: null
+  evidence: []
+placement:
+  primary_category: null
+  section: null
+lifecycle:
+  status: curated
+  reason: null
+processing:
+  discover:
+    status: done
+    updated_at: "2026-12-03T04:14:40.120Z"
+    cause: null
+    next_retry_at: null
+  stars:
+    status: pending
+    updated_at: null
+    cause: null
+  categorize:
+    status: skipped
+    updated_at: "2026-12-03T04:14:47.086Z"
+    cause:
+      type: missing_metadata
+      message: Item is not ready for categorization
+    next_retry_at: null

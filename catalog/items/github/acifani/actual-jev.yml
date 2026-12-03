@@ -1,0 +1,87 @@
+id: github__acifani__actual-jev
+kind: github-repo
+name: acifani/actual-jev
+canonical_url: https://github.com/acifani/actual-jev
+identity:
+  github_repo: acifani/actual-jev
+provenance:
+  discoveries:
+    - id: discovery__github__acifani__actual-jev__awesome-list__hellogumbo__awesome-jev
+      discovered_at: "2026-12-03T04:14:40.118Z"
+      source:
+        type: awesome-list
+        name: hellogumbo/awesome-jev
+        url: https://github.com/hellogumbo/awesome-jev
+        repository: hellogumbo/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Demos & playgrounds
+        anchor_text: actual-jev
+        extracted_url: https://github.com/acifani/actual-jev
+        surrounding_text: "- [actual-jev](https://github.com/acifani/actual-jev) ([site](https://www.npmjs.com/package/actual-jev)) - Categorize Actual transactions with Jev."
+        confidence: high
+    - id: discovery__github__acifani__actual-jev__awesome-list__appitstudio__awesome-jev
+      discovered_at: "2026-12-03T04:14:40.118Z"
+      source:
+        type: awesome-list
+        name: AppitStudio/awesome-jev
+        url: https://github.com/appitstudio/awesome-jev
+        repository: AppitStudio/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Community projects
+          - Apps powered by Jev
+        anchor_text: actual-jev by Alessandro Cifani (CLI that categorises uncategorised Actual Budget transactions with Jev)
+        extracted_url: https://github.com/acifani/actual-jev
+        surrounding_text: "- [actual-jev by Alessandro Cifani (CLI that categorises uncategorised Actual Budget transactions with Jev)](https://github.com/acifani/actual-jev) - `Open source` · `Free source build` · `BYOK`. Command-line tool for Actual Budget users: it finds uncategorised transactions and split items, asks Jev to pick a category from your own category list (using a few already-categorised examples per category), and lets you review each suggestion, preview with `--dry-run`, or apply only suggestions at or above a confidence threshold with `--auto`. Transfers are skipped and conflicting payee history is left for manual review. [Project guide](community/projects/apps/actual-jev.md)."
+        confidence: high
+metadata:
+  github:
+    stars: null
+    forks: null
+    license: null
+    archived: null
+    full_name: null
+    html_url: null
+    created_at: null
+    pushed_at: null
+    description: null
+    homepage: null
+    topics: null
+    last_checked_at: null
+    readme: null
+insights:
+  summary: null
+  why_it_matters: null
+  mental_damage: null
+  tags: []
+  confidence: null
+curation:
+  status: pending
+  reason: null
+  evidence: []
+placement:
+  primary_category: null
+  section: null
+lifecycle:
+  status: curated
+  reason: null
+processing:
+  discover:
+    status: done
+    updated_at: "2026-12-03T04:14:40.119Z"
+    cause: null
+    next_retry_at: null
+  stars:
+    status: pending
+    updated_at: null
+    cause: null
+  categorize:
+    status: skipped
+    updated_at: "2026-12-03T04:14:47.085Z"
+    cause:
+      type: missing_metadata
+      message: Item is not ready for categorization
+    next_retry_at: null

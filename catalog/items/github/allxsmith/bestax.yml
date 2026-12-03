@@ -38,6 +38,21 @@ provenance:
         extracted_url: https://github.com/allxsmith/bestax
         surrounding_text: "-   **[allxsmith/bestax](https://github.com/allxsmith/bestax)** [![GitHub stars](https://img.shields.io/github/stars/allxsmith/bestax?style=social)](https://github.com/allxsmith/bestax): Offline MCP server that gives coding agents props, examples, CSS variables and skills for the Bestax React component library built on Bulma."
         confidence: high
+    - id: discovery__github__allxsmith__bestax__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-12-03T04:14:40.118Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - MCP Servers and Directories
+        anchor_text: Bestax
+        extracted_url: https://github.com/allxsmith/bestax
+        surrounding_text: "- **[Bestax](https://github.com/allxsmith/bestax/tree/main/bestax-mcp)** – MCP server that gives coding agents the props, examples, CSS variables and Agent Skills for the Bestax React component library (Bulma v1). Runs offline."
+        confidence: high
 metadata:
   github:
     stars: null
@@ -72,7 +87,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-11-05T04:13:55.608Z"
+    updated_at: "2026-12-03T04:14:40.119Z"
     cause: null
     next_retry_at: null
   stars:
@@ -81,7 +96,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-11-30T04:13:03.149Z"
+    updated_at: "2026-12-03T04:14:47.085Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization
