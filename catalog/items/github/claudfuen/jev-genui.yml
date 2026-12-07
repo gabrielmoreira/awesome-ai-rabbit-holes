@@ -22,6 +22,21 @@ provenance:
         extracted_url: https://github.com/claudfuen/jev-genui
         surrounding_text: "- [Jev/ui (jev-genui)](https://github.com/claudfuen/jev-genui) - `Source available` · `Free source build` · `BYOK`. Generative UI sandbox: TypeSafe Jev walks a UI grammar; React renders live. [Project guide](community/projects/apps/jev-genui.md)."
         confidence: high
+    - id: discovery__github__claudfuen__jev-genui__awesome-list__hellogumbo__awesome-jev
+      discovered_at: "2026-12-07T04:12:21.533Z"
+      source:
+        type: awesome-list
+        name: hellogumbo/awesome-jev
+        url: https://github.com/hellogumbo/awesome-jev
+        repository: hellogumbo/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Demos & playgrounds
+        anchor_text: jev-genui
+        extracted_url: https://github.com/claudfuen/jev-genui
+        surrounding_text: "- [jev-genui](https://github.com/claudfuen/jev-genui) ([site](https://jev-genui-kappa.vercel.app)) - Generative UI sandbox: Jev composes the interface as you type, one typed decision at a time."
+        confidence: high
 metadata:
   github:
     stars: 1
@@ -60,7 +75,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.452Z"
+    updated_at: "2026-12-07T04:12:21.535Z"
     cause: null
     next_retry_at: null
   stars:
@@ -70,7 +85,7 @@ processing:
     next_retry_at: null
   categorize:
     status: skipped
-    updated_at: "2026-12-03T04:14:47.086Z"
+    updated_at: "2026-12-07T04:12:28.955Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

@@ -1,0 +1,86 @@
+id: github__itsomidkarami__kraft
+kind: github-repo
+name: itsomidkarami/kraft
+canonical_url: https://github.com/itsomidkarami/kraft
+identity:
+  github_repo: itsomidkarami/kraft
+provenance:
+  discoveries:
+    - id: discovery__github__itsomidkarami__kraft__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-12-07T04:12:21.533Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - Coding Agents
+        anchor_text: Kraft
+        extracted_url: https://github.com/itsomidkarami/kraft
+        surrounding_text: "- **[Kraft](https://github.com/itsOmidKarami/kraft)** – Open-source local orchestrator that takes a coding agent from spec to pull request in its own git worktree, running steps in order from a YAML chain file and stopping for a person to approve the spec, the plan and the final review."
+        confidence: high
+    - id: discovery__github__itsomidkarami__kraft__awesome-list__engineering4ai__awesome-spec-driven-development
+      discovered_at: "2026-12-07T04:12:21.533Z"
+      source:
+        type: awesome-list
+        name: Engineering4AI/awesome-spec-driven-development
+        url: https://github.com/engineering4ai/awesome-spec-driven-development
+        repository: Engineering4AI/awesome-spec-driven-development
+      extraction:
+        mode: parsed
+        section_path:
+          - Workflow Management
+        anchor_text: Kraft
+        extracted_url: https://github.com/itsomidkarami/kraft
+        surrounding_text: "- [Kraft](https://github.com/itsOmidKarami/kraft) ![](https://img.shields.io/github/stars/itsOmidKarami/kraft.svg?cacheSeconds=86400) - Local orchestrator that has a coding agent write a spec and then a plan, stops for a person to approve each, builds the change in its own git worktree and opens a pull request for a final review. Steps run in order from a YAML chain file. Claude Code by default; Codex, Cursor, Gemini CLI, OpenCode, Amp and Antigravity can run steps. Apache-2.0."
+        confidence: high
+metadata:
+  github:
+    stars: null
+    forks: null
+    license: null
+    archived: null
+    full_name: null
+    html_url: null
+    created_at: null
+    pushed_at: null
+    description: null
+    homepage: null
+    topics: null
+    last_checked_at: null
+    readme: null
+insights:
+  summary: null
+  why_it_matters: null
+  mental_damage: null
+  tags: []
+  confidence: null
+curation:
+  status: pending
+  reason: null
+  evidence: []
+placement:
+  primary_category: null
+  section: null
+lifecycle:
+  status: curated
+  reason: null
+processing:
+  discover:
+    status: done
+    updated_at: "2026-12-07T04:12:21.536Z"
+    cause: null
+    next_retry_at: null
+  stars:
+    status: pending
+    updated_at: null
+    cause: null
+  categorize:
+    status: skipped
+    updated_at: "2026-12-07T04:12:28.957Z"
+    cause:
+      type: missing_metadata
+      message: Item is not ready for categorization
+    next_retry_at: null

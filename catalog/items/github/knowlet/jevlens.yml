@@ -22,6 +22,22 @@ provenance:
         extracted_url: https://github.com/knowlet/jevlens
         surrounding_text: "| [jevlens](https://github.com/knowlet/jevlens) | ★ 0 | JavaScript | 2026-09-20 | Chrome extension that uses Jev to annotate articles and posts on X and Threads. |"
         confidence: high
+    - id: discovery__github__knowlet__jevlens__awesome-list__appitstudio__awesome-jev
+      discovered_at: "2026-12-07T04:12:21.533Z"
+      source:
+        type: awesome-list
+        name: AppitStudio/awesome-jev
+        url: https://github.com/appitstudio/awesome-jev
+        repository: AppitStudio/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Community projects
+          - Apps powered by Jev
+        anchor_text: JevLens by Albert Hsieh (Chrome extension that badges X, Threads and article content with Jev signals for spam, engagement bait, AI content farms, bot-like accounts, political framing and adult promotion)
+        extracted_url: https://github.com/knowlet/jevlens
+        surrounding_text: "- [JevLens by Albert Hsieh (Chrome extension that badges X, Threads and article content with Jev signals for spam, engagement bait, AI content farms, bot-like accounts, political framing and adult promotion)](https://github.com/knowlet/jevlens) - `Open source` · `Free source build` · `BYOK`. Manifest V3 Chrome extension that annotates articles and X/Twitter and Threads posts with typed Jev decisions, then shows badges and can mark, dim or collapse posts. Since v0.5 it also extracts up to three post images and analyses them locally (Chrome's built-in Prompt API, OCR and QR detection where available), so Jev sees structured image evidence instead of the raw image. There is no proxy: the extension calls TypeSafe directly with your key. The interface is in Traditional Chinese. Distinct from the listed k4its1t/jevlens evaluation tool. [Project guide](community/projects/apps/knowlet-jevlens.md)."
+        confidence: high
 metadata:
   github:
     stars: 0
@@ -58,7 +74,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.464Z"
+    updated_at: "2026-12-07T04:12:21.537Z"
     cause: null
     next_retry_at: null
   stars:
@@ -67,7 +83,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-03T04:14:47.089Z"
+    updated_at: "2026-12-07T04:12:28.958Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

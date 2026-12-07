@@ -37,6 +37,21 @@ provenance:
         extracted_url: https://github.com/reinhard-z/vision-jev
         surrounding_text: "- [Jev Driver](https://github.com/reinhard-z/vision-jev) ![stars](https://img.shields.io/github/stars/reinhard-z/vision-jev?style=flat-square&label=%E2%98%85) - Simulation: a top-down driving game where Florence-2 captions each image dropped on the road in the browser and a Cloudflare Worker asks Jev three `Choice` questions (action, category, speed limit) about the caption and its lane or sidewalk, with no rule table overriding the answer; live at drive.mrza.ch, about 330 ms median and $0.00004 per decision."
         confidence: high
+    - id: discovery__github__reinhard-z__vision-jev__awesome-list__hellogumbo__awesome-jev
+      discovered_at: "2026-12-07T04:12:21.533Z"
+      source:
+        type: awesome-list
+        name: hellogumbo/awesome-jev
+        url: https://github.com/hellogumbo/awesome-jev
+        repository: hellogumbo/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Browser & computer use
+        anchor_text: vision-jev
+        extracted_url: https://github.com/reinhard-z/vision-jev
+        surrounding_text: "- [vision-jev](https://github.com/reinhard-z/vision-jev) ([site](https://drive.mrza.ch/)) - Browser driving game that captions dropped road images locally, then uses Jev Choice answers to drive the car while code owns physics and timing."
+        confidence: high
 metadata:
   github:
     stars: null
@@ -72,7 +87,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.423Z"
+    updated_at: "2026-12-07T04:12:21.535Z"
     cause: null
     next_retry_at: null
   stars:
@@ -81,7 +96,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-03T04:14:47.091Z"
+    updated_at: "2026-12-07T04:12:28.961Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

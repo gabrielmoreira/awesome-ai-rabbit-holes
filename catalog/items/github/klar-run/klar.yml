@@ -1,0 +1,87 @@
+id: github__klar-run__klar
+kind: github-repo
+name: klar-run/klar
+canonical_url: https://github.com/klar-run/klar
+identity:
+  github_repo: klar-run/klar
+provenance:
+  discoveries:
+    - id: discovery__github__klar-run__klar__awesome-list__mobinx__awesome-mcp-list
+      discovered_at: "2026-12-07T04:12:21.533Z"
+      source:
+        type: awesome-list
+        name: MobinX/awesome-mcp-list
+        url: https://github.com/mobinx/awesome-mcp-list
+        repository: MobinX/awesome-mcp-list
+      extraction:
+        mode: parsed
+        section_path:
+          - Contributing
+          - 💻 Developer Tools
+        anchor_text: klar-run/klar
+        extracted_url: https://github.com/klar-run/klar
+        surrounding_text: "-   **[klar-run/klar](https://github.com/klar-run/klar)** [![GitHub stars](https://img.shields.io/github/stars/klar-run/klar?style=social)](https://github.com/klar-run/klar): Local stdio MCP server (`npx -y klar-mcp`) that lets coding agents find and add 110 plain-SVG React chart components and 12 example dashboards to a project."
+        confidence: high
+    - id: discovery__github__klar-run__klar__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-12-07T04:12:21.533Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - MCP Servers and Directories
+        anchor_text: Klar
+        extracted_url: https://github.com/klar-run/klar
+        surrounding_text: "- **[Klar](https://github.com/klar-run/klar)** – Local stdio MCP server (`klar-mcp`) and Claude Code plugin that add React chart components in plain SVG to a project: 110 charts and 12 example dashboards, light and dark, MIT."
+        confidence: high
+metadata:
+  github:
+    stars: null
+    forks: null
+    license: null
+    archived: null
+    full_name: null
+    html_url: null
+    created_at: null
+    pushed_at: null
+    description: null
+    homepage: null
+    topics: null
+    last_checked_at: null
+    readme: null
+insights:
+  summary: null
+  why_it_matters: null
+  mental_damage: null
+  tags: []
+  confidence: null
+curation:
+  status: pending
+  reason: null
+  evidence: []
+placement:
+  primary_category: null
+  section: null
+lifecycle:
+  status: curated
+  reason: null
+processing:
+  discover:
+    status: done
+    updated_at: "2026-12-07T04:12:21.536Z"
+    cause: null
+    next_retry_at: null
+  stars:
+    status: pending
+    updated_at: null
+    cause: null
+  categorize:
+    status: skipped
+    updated_at: "2026-12-07T04:12:28.958Z"
+    cause:
+      type: missing_metadata
+      message: Item is not ready for categorization
+    next_retry_at: null

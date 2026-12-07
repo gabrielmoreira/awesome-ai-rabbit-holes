@@ -22,6 +22,21 @@ provenance:
         extracted_url: https://github.com/kleaphq/cli
         surrounding_text: "-   **[kleaphq/cli](https://github.com/kleaphq/cli)** [![GitHub stars](https://img.shields.io/github/stars/kleaphq/cli?style=social)](https://github.com/kleaphq/cli): AI website builder MCP — create apps, edit files, connect domains, and publish over a remote HTTP endpoint (`https://kleap.co/api/mcp`)."
         confidence: high
+    - id: discovery__github__kleaphq__cli__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-12-07T04:12:21.533Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - App Builders
+        anchor_text: CLI
+        extracted_url: https://github.com/kleaphq/cli
+        surrounding_text: "- **[Kleap](https://kleap.co/)** – AI website and app builder with hosting, database, auth and domains included; sites can also be built and edited by your own agent through its MCP server and [CLI](https://github.com/kleaphq/cli). Free tier available."
+        confidence: high
 metadata:
   github:
     stars: 1
@@ -58,7 +73,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.464Z"
+    updated_at: "2026-12-07T04:12:21.536Z"
     cause: null
     next_retry_at: null
   stars:
@@ -67,7 +82,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-03T04:14:47.089Z"
+    updated_at: "2026-12-07T04:12:28.958Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

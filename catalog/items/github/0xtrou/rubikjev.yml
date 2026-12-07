@@ -37,6 +37,22 @@ provenance:
         extracted_url: https://github.com/0xtrou/rubikjev
         surrounding_text: "| [rubikjev](https://github.com/0xtrou/rubikjev) | ★ 1 | TypeScript | 2026-09-19 | Challenge the Jev's intelligence in Rubik Cube puzzles. |"
         confidence: high
+    - id: discovery__github__0xtrou__rubikjev__awesome-list__appitstudio__awesome-jev
+      discovered_at: "2026-12-07T04:12:21.533Z"
+      source:
+        type: awesome-list
+        name: AppitStudio/awesome-jev
+        url: https://github.com/appitstudio/awesome-jev
+        repository: AppitStudio/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Community projects
+          - Apps powered by Jev
+        anchor_text: Jev Solves the Cube (rubikjev) by trou (a 3D Rubik's cube playground where Jev rates your scramble and then picks the solve one move at a time)
+        extracted_url: https://github.com/0xtrou/rubikjev
+        surrounding_text: "- [Jev Solves the Cube (rubikjev) by trou (a 3D Rubik's cube playground where Jev rates your scramble and then picks the solve one move at a time)](https://github.com/0xtrou/rubikjev) - `Source available` · `Free`. A one-page 3D Rubik's cube game in the browser. You scramble the cube (presets up to 4,900 turns), Jev rates the result with a meme tier, a 1–5 star difficulty score and a roast, then plays the solve one judged move at a time over a server-sent event stream, with an option it can pick to hand the rest to a near-optimal solver. XP, ranks and a double-or-nothing slot round add the game layer. [Project guide](community/projects/apps/rubikjev.md)."
+        confidence: high
 metadata:
   github:
     stars: 6
@@ -80,12 +96,12 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.408Z"
+    updated_at: "2026-12-07T04:12:21.535Z"
     cause: null
     next_retry_at: null
   stars:
     status: deferred
-    updated_at: "2026-12-03T04:14:44.035Z"
+    updated_at: "2026-12-07T04:12:24.683Z"
     cause:
       type: github_unavailable
       message: Could not fetch GitHub metadata for 0xtrou/rubikjev

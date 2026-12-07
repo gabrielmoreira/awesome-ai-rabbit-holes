@@ -22,6 +22,21 @@ provenance:
         extracted_url: https://github.com/kuhung/understanding-jev
         surrounding_text: "- [深入解读 Jev 模型：毫秒级判定与工程边界](https://github.com/kuhung/understanding-jev) ![stars](https://img.shields.io/github/stars/kuhung/understanding-jev?style=flat-square&label=%E2%98%85) - Chinese deep-dive: examines Jev's millisecond judgments and, more usefully, where its engineering boundaries lie."
         confidence: high
+    - id: discovery__github__kuhung__understanding-jev__awesome-list__hellogumbo__awesome-jev
+      discovered_at: "2026-12-07T04:12:21.533Z"
+      source:
+        type: awesome-list
+        name: hellogumbo/awesome-jev
+        url: https://github.com/hellogumbo/awesome-jev
+        repository: hellogumbo/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Benchmarks & research
+        anchor_text: understanding-jev
+        extracted_url: https://github.com/kuhung/understanding-jev
+        surrounding_text: "- [understanding-jev](https://github.com/kuhung/understanding-jev) ([site](https://jev.kuhung.me)) - Bilingual deep dive, 20-line local reproduction, 10k+ latency probes & production patterns for TypeSafe Jev (single-step discriminator)."
+        confidence: high
 metadata:
   github:
     stars: 4
@@ -58,7 +73,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.464Z"
+    updated_at: "2026-12-07T04:12:21.537Z"
     cause: null
     next_retry_at: null
   stars:
@@ -67,7 +82,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-03T04:14:47.089Z"
+    updated_at: "2026-12-07T04:12:28.958Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

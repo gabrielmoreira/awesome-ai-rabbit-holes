@@ -1,0 +1,87 @@
+id: github__kernel-hunter__mudroom
+kind: github-repo
+name: kernel-hunter/mudroom
+canonical_url: https://github.com/kernel-hunter/mudroom
+identity:
+  github_repo: kernel-hunter/mudroom
+provenance:
+  discoveries:
+    - id: discovery__github__kernel-hunter__mudroom__awesome-list__bradagi__awesome-cli-coding-agents
+      discovered_at: "2026-12-07T04:12:21.533Z"
+      source:
+        type: awesome-list
+        name: bradAGI/awesome-cli-coding-agents
+        url: https://github.com/bradagi/awesome-cli-coding-agents
+        repository: bradAGI/awesome-cli-coding-agents
+      extraction:
+        mode: parsed
+        section_path:
+          - Harnesses & orchestration
+          - Agent infrastructure
+        anchor_text: Mudroom
+        extracted_url: https://github.com/kernel-hunter/mudroom
+        surrounding_text: "- **[Mudroom](https://github.com/Kernel-Hunter/mudroom)** `⭐ 22` — macOS app and CLI that runs Claude Code, Codex, Gemini CLI, Aider, opencode or any command in an Apple `container` Linux micro-VM on an APFS copy-on-write clone of your project, behind a network allowlist proxy. You review the diff like a pull request and apply it per file or per hunk, with undo. Swift, MIT."
+        confidence: high
+    - id: discovery__github__kernel-hunter__mudroom__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-12-07T04:12:21.533Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - Coding Agents
+        anchor_text: Mudroom
+        extracted_url: https://github.com/kernel-hunter/mudroom
+        surrounding_text: "- **[Mudroom](https://github.com/Kernel-Hunter/mudroom)** – Runs coding agents (Claude Code, Codex, Gemini CLI, Aider, opencode) in a Linux micro-VM on a copy-on-write clone of your project, behind a network allowlist, then lets you review and apply the diff per file or per hunk."
+        confidence: high
+metadata:
+  github:
+    stars: null
+    forks: null
+    license: null
+    archived: null
+    full_name: null
+    html_url: null
+    created_at: null
+    pushed_at: null
+    description: null
+    homepage: null
+    topics: null
+    last_checked_at: null
+    readme: null
+insights:
+  summary: null
+  why_it_matters: null
+  mental_damage: null
+  tags: []
+  confidence: null
+curation:
+  status: pending
+  reason: null
+  evidence: []
+placement:
+  primary_category: null
+  section: null
+lifecycle:
+  status: curated
+  reason: null
+processing:
+  discover:
+    status: done
+    updated_at: "2026-12-07T04:12:21.536Z"
+    cause: null
+    next_retry_at: null
+  stars:
+    status: pending
+    updated_at: null
+    cause: null
+  categorize:
+    status: skipped
+    updated_at: "2026-12-07T04:12:28.958Z"
+    cause:
+      type: missing_metadata
+      message: Item is not ready for categorization
+    next_retry_at: null

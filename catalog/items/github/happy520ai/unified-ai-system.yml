@@ -22,6 +22,21 @@ provenance:
         extracted_url: https://github.com/happy520ai/unified-ai-system
         surrounding_text: "-   **[happy520ai/unified-ai-system](https://github.com/happy520ai/unified-ai-system)** [![GitHub stars](https://img.shields.io/github/stars/happy520ai/unified-ai-system?style=social)](https://github.com/happy520ai/unified-ai-system): Self-hosted AI gateway and MCP server with governed tools, virtual-key budgets, prompt enhancement and an audit chain, runnable without any provider key."
         confidence: high
+    - id: discovery__github__happy520ai__unified-ai-system__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-12-07T04:12:21.533Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - Local LLM Tools
+        anchor_text: Unified AI System
+        extracted_url: https://github.com/happy520ai/unified-ai-system
+        surrounding_text: "- **[Unified AI System](https://github.com/happy520ai/unified-ai-system)** – Apache-2.0 self-hosted gateway in front of local and hosted models: OpenAI/Anthropic-compatible APIs, virtual keys with token budgets, exact + lexical-approximate cache, audit trail, and an stdio MCP server with reverse governance — ships a deterministic local fake provider, so the whole surface is testable with no GPU and no API key."
+        confidence: high
 metadata:
   github:
     stars: 7
@@ -82,7 +97,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.458Z"
+    updated_at: "2026-12-07T04:12:21.535Z"
     cause: null
     next_retry_at: null
   stars:
@@ -92,7 +107,7 @@ processing:
     next_retry_at: null
   categorize:
     status: skipped
-    updated_at: "2026-12-03T04:14:47.088Z"
+    updated_at: "2026-12-07T04:12:28.957Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

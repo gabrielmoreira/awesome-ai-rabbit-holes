@@ -1,0 +1,87 @@
+id: github__genclass-dev__genclass
+kind: github-repo
+name: genclass-dev/genclass
+canonical_url: https://github.com/genclass-dev/genclass
+identity:
+  github_repo: genclass-dev/genclass
+provenance:
+  discoveries:
+    - id: discovery__github__genclass-dev__genclass__awesome-list__mobinx__awesome-mcp-list
+      discovered_at: "2026-12-07T04:12:21.533Z"
+      source:
+        type: awesome-list
+        name: MobinX/awesome-mcp-list
+        url: https://github.com/mobinx/awesome-mcp-list
+        repository: MobinX/awesome-mcp-list
+      extraction:
+        mode: parsed
+        section_path:
+          - Contributing
+          - 💻 Developer Tools
+        anchor_text: genclass-dev/GenClass
+        extracted_url: https://github.com/genclass-dev/genclass
+        surrounding_text: "-   **[genclass-dev/GenClass](https://github.com/genclass-dev/GenClass)** [![GitHub stars](https://img.shields.io/github/stars/genclass-dev/GenClass?style=social)](https://github.com/genclass-dev/GenClass): Local MCP server (packages/mcp, @genclass/mcp on npm) that reports race conditions recorded in a web app's development pages, re-runs a page with network responses delivered in different orders, and replays one order to prove a fix."
+        confidence: high
+    - id: discovery__github__genclass-dev__genclass__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-12-07T04:12:21.533Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - MCP Servers and Directories
+        anchor_text: GenClass MCP
+        extracted_url: https://github.com/genclass-dev/genclass
+        surrounding_text: "- **[GenClass MCP](https://github.com/genclass-dev/GenClass/tree/main/packages/mcp)** – Local MCP server that shows coding agents what happened in a web app's development pages in causal order (clicks, requests, responses, the state writes it can see), re-runs a page with responses delivered in different orders to find race conditions, replays one order to check a fix and writes a Playwright test. Apache-2.0. The page side uses `@genclass/runtime`, whose anonymous diagnostics are on by default on public hosts, off on localhost, and turned off with `telemetry: false`."
+        confidence: high
+metadata:
+  github:
+    stars: null
+    forks: null
+    license: null
+    archived: null
+    full_name: null
+    html_url: null
+    created_at: null
+    pushed_at: null
+    description: null
+    homepage: null
+    topics: null
+    last_checked_at: null
+    readme: null
+insights:
+  summary: null
+  why_it_matters: null
+  mental_damage: null
+  tags: []
+  confidence: null
+curation:
+  status: pending
+  reason: null
+  evidence: []
+placement:
+  primary_category: null
+  section: null
+lifecycle:
+  status: curated
+  reason: null
+processing:
+  discover:
+    status: done
+    updated_at: "2026-12-07T04:12:21.535Z"
+    cause: null
+    next_retry_at: null
+  stars:
+    status: pending
+    updated_at: null
+    cause: null
+  categorize:
+    status: skipped
+    updated_at: "2026-12-07T04:12:28.956Z"
+    cause:
+      type: missing_metadata
+      message: Item is not ready for categorization
+    next_retry_at: null
