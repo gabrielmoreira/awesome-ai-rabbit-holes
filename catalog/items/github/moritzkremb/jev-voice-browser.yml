@@ -83,6 +83,22 @@ provenance:
         extracted_url: https://github.com/moritzkremb/jev-voice-browser
         surrounding_text: "- [jev-voice-browser](https://github.com/moritzkremb/jev-voice-browser) - Maps partial speech transcripts to browser intents and observed targets, with code deciding whether to act, wait, or ask."
         confidence: high
+    - id: discovery__github__moritzkremb__jev-voice-browser__awesome-list__yibie__awesome-jev
+      discovered_at: "2026-12-10T04:15:12.155Z"
+      source:
+        type: awesome-list
+        name: yibie/awesome-jev
+        url: https://github.com/yibie/awesome-jev
+        repository: yibie/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Full list
+          - Agent Decisions
+        anchor_text: voice-browser
+        extracted_url: https://github.com/moritzkremb/jev-voice-browser
+        surrounding_text: "- [voice-browser](https://github.com/moritzkremb/jev-voice-browser) ![stars](https://img.shields.io/github/stars/moritzkremb/jev-voice-browser?style=flat-square&label=%E2%98%85) - Browser execution: one Jev request per partial voice transcript asks nine to eleven typed questions on intent, target, completeness and destructiveness in 250-350 ms, and code decides whether to act, wait, ask or ignore."
+        confidence: high
 metadata:
   github:
     stars: 378
@@ -119,7 +135,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.376Z"
+    updated_at: "2026-12-10T04:15:12.155Z"
     cause: null
     next_retry_at: null
   stars:
@@ -128,7 +144,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-07T04:12:28.959Z"
+    updated_at: "2026-12-10T04:15:18.032Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

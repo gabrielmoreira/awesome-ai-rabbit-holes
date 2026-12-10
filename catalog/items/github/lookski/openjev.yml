@@ -21,6 +21,21 @@ provenance:
         extracted_url: https://github.com/lookski/openjev
         surrounding_text: "- [**openjev**](https://github.com/lookski/openjev) — Turn any local LLM into a Jev-style System One decision engine: type-safe answers with raw softmax probabilities. 100% offline, zero API cost."
         confidence: high
+    - id: discovery__github__lookski__openjev__awesome-list__hellogumbo__awesome-jev
+      discovered_at: "2026-12-10T04:15:12.155Z"
+      source:
+        type: awesome-list
+        name: hellogumbo/awesome-jev
+        url: https://github.com/hellogumbo/awesome-jev
+        repository: hellogumbo/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Benchmarks & research
+        anchor_text: openjev (lookski)
+        extracted_url: https://github.com/lookski/openjev
+        surrounding_text: "- [openjev (lookski)](https://github.com/lookski/openjev) ([site](https://linrin0306-openjev-detector.static.hf.space)) - Open decision engine: type-safe answers with raw softmax probabilities from a local LLM or any OpenAI-compatible API. Crush radar for WeChat/QQ/Telegram chats - verdict + next-move advice. | 开放决策引擎: 本地 LLM 或任意 OpenAI 兼容 API, 原始 softmax 概率 + 类型安全回答. 微信/QQ/Telegram 追人雷达: 冲/稳/缓/停 + 下一步建议."
+        confidence: high
 metadata:
   github:
     stars: 3
@@ -57,7 +72,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.466Z"
+    updated_at: "2026-12-10T04:15:12.156Z"
     cause: null
     next_retry_at: null
   stars:
@@ -66,7 +81,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-07T04:12:28.958Z"
+    updated_at: "2026-12-10T04:15:18.031Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

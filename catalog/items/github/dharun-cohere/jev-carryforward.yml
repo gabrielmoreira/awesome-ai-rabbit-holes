@@ -36,6 +36,37 @@ provenance:
         extracted_url: https://github.com/dharundp6/jev-carryforward
         surrounding_text: "- [**jev-carryforward**](https://github.com/Dharundp6/jev-carryforward) — What your last session knew, scored against what this one is doing. MCP server: a per-project ledger written as things happen, recalled per task with TypeSafe's Jev evaluation model via Vercel AI Gateway."
         confidence: high
+    - id: discovery__github__dharun-cohere__jev-carryforward__awesome-list__hellogumbo__awesome-jev
+      discovered_at: "2026-12-10T04:15:12.155Z"
+      source:
+        type: awesome-list
+        name: hellogumbo/awesome-jev
+        url: https://github.com/hellogumbo/awesome-jev
+        repository: hellogumbo/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Benchmarks & research
+        anchor_text: jev-carryforward
+        extracted_url: https://github.com/dharun-cohere/jev-carryforward
+        surrounding_text: "- [jev-carryforward](https://github.com/dharun-cohere/jev-carryforward) ([site](https://www.npmjs.com/package/carryforward)) - What your last session knew, scored against what this one is doing. MCP server: a per-project ledger written as things happen, recalled per task with TypeSafe's Jev evaluation model via Vercel AI Gateway."
+        confidence: high
+    - id: discovery__github__dharun-cohere__jev-carryforward__awesome-list__appitstudio__awesome-jev
+      discovered_at: "2026-12-10T04:15:12.155Z"
+      source:
+        type: awesome-list
+        name: AppitStudio/awesome-jev
+        url: https://github.com/appitstudio/awesome-jev
+        repository: AppitStudio/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Community projects
+          - Developer projects and integrations
+        anchor_text: carryforward by Dharun Prasanth (an MCP server that keeps a per-project ledger and has Jev pick which entries matter for the next task)
+        extracted_url: https://github.com/dharun-cohere/jev-carryforward
+        surrounding_text: "- [carryforward by Dharun Prasanth (an MCP server that keeps a per-project ledger and has Jev pick which entries matter for the next task)](https://github.com/dharun-cohere/jev-carryforward) - An MCP server and CLI (npm `carryforward`) with two tools: `record` saves a constraint, decision, measurement or correction the moment it happens, and `recall` brings the ledger back at the start of a task. Constraints and corrections are always returned in full; for every other entry Jev answers one yes/no question (would not knowing this cause wrong or repeated work on the task starting now?), and the probability decides whether you see the full entry, one line, or nothing. Nothing is summarised or deleted, and without a key `recall` returns the whole list unscored. A Claude Code `SessionStart` hook example loads it automatically. [Project guide](community/projects/tools/carryforward.md)."
+        confidence: high
 metadata:
   github:
     stars: 2
@@ -85,14 +116,14 @@ lifecycle:
 processing:
   categorize:
     status: skipped
-    updated_at: "2026-12-07T04:12:28.955Z"
+    updated_at: "2026-12-10T04:15:18.029Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization
     next_retry_at: null
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.412Z"
+    updated_at: "2026-12-10T04:15:12.156Z"
     cause: null
     next_retry_at: null
   stars:

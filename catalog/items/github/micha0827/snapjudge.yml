@@ -22,6 +22,22 @@ provenance:
         extracted_url: https://github.com/micha0827/snapjudge
         surrounding_text: "| [snapjudge](https://github.com/Micha0827/snapjudge) | ★ 11 | Python | 2026-09-23 | Typed decisions (choice / score / yes-no) from local Qwen models on Apple Silicon. Probabilities come straight from the logits, no text generation. TypeSafe-compatible HTTP API, runs on MLX. |"
         confidence: high
+    - id: discovery__github__micha0827__snapjudge__awesome-list__yibie__awesome-jev
+      discovered_at: "2026-12-10T04:15:12.155Z"
+      source:
+        type: awesome-list
+        name: yibie/awesome-jev
+        url: https://github.com/yibie/awesome-jev
+        repository: yibie/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Full list
+          - Calibration & Research
+        anchor_text: snapjudge
+        extracted_url: https://github.com/micha0827/snapjudge
+        surrounding_text: "- [snapjudge](https://github.com/Micha0827/snapjudge) ![stars](https://img.shields.io/github/stars/Micha0827/snapjudge?style=flat-square&label=%E2%98%85) - Local judge: typed decisions from Qwen models on a Mac, reading probabilities straight from the next-token logits with no text generation and no JSON parsing."
+        confidence: high
 metadata:
   github:
     stars: 14
@@ -58,7 +74,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.467Z"
+    updated_at: "2026-12-10T04:15:12.157Z"
     cause: null
     next_retry_at: null
   stars:
@@ -67,7 +83,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-07T04:12:28.959Z"
+    updated_at: "2026-12-10T04:15:18.032Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

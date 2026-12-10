@@ -1,0 +1,87 @@
+id: github__mandarelabs__mandare
+kind: github-repo
+name: mandarelabs/mandare
+canonical_url: https://github.com/mandarelabs/mandare
+identity:
+  github_repo: mandarelabs/mandare
+provenance:
+  discoveries:
+    - id: discovery__github__mandarelabs__mandare__awesome-list__mobinx__awesome-mcp-list
+      discovered_at: "2026-12-10T04:15:12.155Z"
+      source:
+        type: awesome-list
+        name: MobinX/awesome-mcp-list
+        url: https://github.com/mobinx/awesome-mcp-list
+        repository: MobinX/awesome-mcp-list
+      extraction:
+        mode: parsed
+        section_path:
+          - Contributing
+          - 📊 Monitoring
+        anchor_text: mandarelabs/mandare
+        extracted_url: https://github.com/mandarelabs/mandare
+        surrounding_text: "-   **[mandarelabs/mandare](https://github.com/mandarelabs/mandare)** [![GitHub stars](https://img.shields.io/github/stars/mandarelabs/mandare?style=social)](https://github.com/mandarelabs/mandare): Verifies an agent fleet's tamper-evident ledger, checks mandate budgets and kills a runaway agent over MCP."
+        confidence: high
+    - id: discovery__github__mandarelabs__mandare__awesome-list__tensorchord__awesome-llmops
+      discovered_at: "2026-12-10T04:15:12.155Z"
+      source:
+        type: awesome-list
+        name: tensorchord/Awesome-LLMOps
+        url: https://github.com/tensorchord/awesome-llmops
+        repository: tensorchord/Awesome-LLMOps
+      extraction:
+        mode: parsed
+        section_path:
+          - LLMOps
+        anchor_text: Mandare
+        extracted_url: https://github.com/mandarelabs/mandare
+        surrounding_text: "| [Mandare](https://github.com/mandarelabs/mandare) | Self-hosted LLM gateway that enforces human-signed per-agent spend mandates (cost reserved before the call), records every allow and refusal in a tamper-evident ledger, and has a kill switch. | ![GitHub Badge](https://img.shields.io/github/stars/mandarelabs/mandare.svg?style=flat-square) |"
+        confidence: high
+metadata:
+  github:
+    stars: null
+    forks: null
+    license: null
+    archived: null
+    full_name: null
+    html_url: null
+    created_at: null
+    pushed_at: null
+    description: null
+    homepage: null
+    topics: null
+    last_checked_at: null
+    readme: null
+insights:
+  summary: null
+  why_it_matters: null
+  mental_damage: null
+  tags: []
+  confidence: null
+curation:
+  status: pending
+  reason: null
+  evidence: []
+placement:
+  primary_category: null
+  section: null
+lifecycle:
+  status: curated
+  reason: null
+processing:
+  discover:
+    status: done
+    updated_at: "2026-12-10T04:15:12.156Z"
+    cause: null
+    next_retry_at: null
+  stars:
+    status: pending
+    updated_at: null
+    cause: null
+  categorize:
+    status: skipped
+    updated_at: "2026-12-10T04:15:18.032Z"
+    cause:
+      type: missing_metadata
+      message: Item is not ready for categorization
+    next_retry_at: null

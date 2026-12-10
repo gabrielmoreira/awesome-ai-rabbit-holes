@@ -36,6 +36,22 @@ provenance:
         extracted_url: https://github.com/marker-inc-korea/autorag
         surrounding_text: "23. [AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG): RAG AutoML tool for automatically finding an optimal RAG pipeline for your data."
         confidence: high
+    - id: discovery__github__marker-inc-korea__autorag__awesome-list__appitstudio__awesome-jev
+      discovered_at: "2026-12-10T04:15:12.155Z"
+      source:
+        type: awesome-list
+        name: AppitStudio/awesome-jev
+        url: https://github.com/appitstudio/awesome-jev
+        repository: AppitStudio/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Community projects
+          - Developer projects and integrations
+        anchor_text: AutoRAG Agent by Markr.AI and NomaDamas (personal librarian agent that searches and cites your local files, chats and mail, with Jev making every routing and evidence judgment)
+        extracted_url: https://github.com/marker-inc-korea/autorag
+        surrounding_text: "- [AutoRAG Agent by Markr.AI and NomaDamas (personal librarian agent that searches and cites your local files, chats and mail, with Jev making every routing and evidence judgment)](https://github.com/Marker-Inc-Korea/AutoRAG) - Local librarian agent (CLI, terminal UI, MCP server, messengers and TypeScript API) that indexes documents, chats and mail in place and answers with citations. Jev is a required component: it routes each query, checks decomposition and follow-ups, judges whether cited excerpts are relevant and supported, gates `auto` permissions, and labels evidence for an opt-in learning-to-rank reranker. [Project guide](community/projects/tools/autorag-agent.md)."
+        confidence: high
 metadata:
   github:
     stars: 5109
@@ -97,7 +113,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-05-06T22:12:15.590Z"
+    updated_at: "2026-12-10T04:15:12.156Z"
     cause: null
     next_retry_at: null
   stars:
@@ -107,7 +123,7 @@ processing:
     next_retry_at: null
   categorize:
     status: skipped
-    updated_at: "2026-12-07T04:12:28.959Z"
+    updated_at: "2026-12-10T04:15:18.032Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

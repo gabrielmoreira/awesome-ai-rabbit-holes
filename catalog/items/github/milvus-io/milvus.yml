@@ -22,6 +22,21 @@ provenance:
         extracted_url: https://github.com/milvus-io/milvus
         surrounding_text: "| [Milvus](https://github.com/milvus-io/milvus)             | Vector database for scalable similarity search and AI applications.                                                                                                                                                                                                                           | ![GitHub Badge](https://img.shields.io/github/stars/milvus-io/milvus.svg?style=flat-square)           |"
         confidence: high
+    - id: discovery__github__milvus-io__milvus__awesome-list__hellogumbo__awesome-jev
+      discovered_at: "2026-12-10T04:15:12.155Z"
+      source:
+        type: awesome-list
+        name: hellogumbo/awesome-jev
+        url: https://github.com/hellogumbo/awesome-jev
+        repository: hellogumbo/awesome-jev
+      extraction:
+        mode: scraped
+        section_path:
+          - Integrations
+        anchor_text: site
+        extracted_url: https://milvus.io/docs/embeddings.md
+        surrounding_text: "- [Milvus Model](https://github.com/milvus-io/milvus-model) ([site](https://milvus.io/docs/embeddings.md)) - Python reranker adapter that sends candidate documents as Jev Noul questions in one request, then sorts the returned scores and preserves original document indices."
+        confidence: high
 metadata:
   github:
     stars: 45471
@@ -84,7 +99,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-05-06T22:12:15.630Z"
+    updated_at: "2026-12-10T04:15:12.157Z"
     cause: null
     next_retry_at: null
   stars:
@@ -94,7 +109,7 @@ processing:
     next_retry_at: null
   categorize:
     status: skipped
-    updated_at: "2026-12-07T04:12:28.959Z"
+    updated_at: "2026-12-10T04:15:18.032Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

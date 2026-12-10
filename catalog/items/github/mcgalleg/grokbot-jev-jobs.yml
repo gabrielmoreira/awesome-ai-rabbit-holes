@@ -22,6 +22,21 @@ provenance:
         extracted_url: https://github.com/mcgalleg/grokbot-jev-jobs
         surrounding_text: "- [grokbot-jev-jobs](https://github.com/mcgalleg/grokbot-jev-jobs) ![stars](https://img.shields.io/github/stars/mcgalleg/grokbot-jev-jobs?style=flat-square&label=%E2%98%85) - Job search: a daily Vercel cron that scores public job postings against one resume with Jev through the Vercel AI Gateway, so only the plausible matches surface."
         confidence: high
+    - id: discovery__github__mcgalleg__grokbot-jev-jobs__awesome-list__hellogumbo__awesome-jev
+      discovered_at: "2026-12-10T04:15:12.155Z"
+      source:
+        type: awesome-list
+        name: hellogumbo/awesome-jev
+        url: https://github.com/hellogumbo/awesome-jev
+        repository: hellogumbo/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Demos & playgrounds
+        anchor_text: grokbot-jev-jobs
+        extracted_url: https://github.com/mcgalleg/grokbot-jev-jobs
+        surrounding_text: "- [grokbot-jev-jobs](https://github.com/mcgalleg/grokbot-jev-jobs) ([site](https://jev-job-search.vercel.app)) - Scores public job postings against my resume using TypeSafe's jev via the Vercel AI Gateway. Daily Vercel cron."
+        confidence: high
 metadata:
   github:
     stars: 0
@@ -58,7 +73,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.467Z"
+    updated_at: "2026-12-10T04:15:12.156Z"
     cause: null
     next_retry_at: null
   stars:
@@ -67,7 +82,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-07T04:12:28.959Z"
+    updated_at: "2026-12-10T04:15:18.032Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

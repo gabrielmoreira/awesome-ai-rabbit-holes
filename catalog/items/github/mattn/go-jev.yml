@@ -68,6 +68,22 @@ provenance:
         extracted_url: https://github.com/mattn/go-jev
         surrounding_text: "- [**go-jev**](https://github.com/mattn/go-jev) — Go SDK and CLI for TypeSafe Jev: typed decisions (yes/no, choice, score) from a model"
         confidence: high
+    - id: discovery__github__mattn__go-jev__awesome-list__yibie__awesome-jev
+      discovered_at: "2026-12-10T04:15:12.155Z"
+      source:
+        type: awesome-list
+        name: yibie/awesome-jev
+        url: https://github.com/yibie/awesome-jev
+        repository: yibie/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Full list
+          - Infra / SDKs / Integrations
+        anchor_text: go-jev
+        extracted_url: https://github.com/mattn/go-jev
+        surrounding_text: "- [go-jev](https://github.com/mattn/go-jev) ![stars](https://img.shields.io/github/stars/mattn/go-jev?style=flat-square&label=%E2%98%85) - Go SDK: a typed client and CLI that sends `Noul`, `Choice` and `Score` questions to api.typesafe.ai, with unit tests pinning the request and response shapes."
+        confidence: high
 metadata:
   github:
     stars: 41
@@ -104,7 +120,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.385Z"
+    updated_at: "2026-12-10T04:15:12.156Z"
     cause: null
     next_retry_at: null
   stars:
@@ -113,7 +129,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-07T04:12:28.959Z"
+    updated_at: "2026-12-10T04:15:18.032Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization
