@@ -21,6 +21,21 @@ provenance:
         extracted_url: https://github.com/darwintechlab/openjev
         surrounding_text: "- [**openjev**](https://github.com/darwintechlab/openjev) — OpenJev: An Opencode plugin that replaces text-generation decisions with Jev (TypeSafe System One)."
         confidence: high
+    - id: discovery__github__darwintechlab__openjev__awesome-list__hellogumbo__awesome-jev
+      discovered_at: "2026-12-14T04:13:31.252Z"
+      source:
+        type: awesome-list
+        name: hellogumbo/awesome-jev
+        url: https://github.com/hellogumbo/awesome-jev
+        repository: hellogumbo/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Benchmarks & research
+        anchor_text: openjev (darwintechlab)
+        extracted_url: https://github.com/darwintechlab/openjev
+        surrounding_text: "- [openjev (darwintechlab)](https://github.com/darwintechlab/openjev) - OpenJev: An Opencode plugin that replaces text-generation decisions with Jev (TypeSafe System One)."
+        confidence: high
 metadata:
   github:
     stars: 9
@@ -59,7 +74,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.454Z"
+    updated_at: "2026-12-14T04:13:31.254Z"
     cause: null
     next_retry_at: null
   stars:
@@ -69,7 +84,7 @@ processing:
     next_retry_at: null
   categorize:
     status: skipped
-    updated_at: "2026-12-10T04:15:18.029Z"
+    updated_at: "2026-12-14T04:13:36.942Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

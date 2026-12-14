@@ -23,6 +23,22 @@ provenance:
         extracted_url: https://github.com/modelcontextprotocol/registry
         surrounding_text: "| [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) | Community-driven MCP server registry | ![Stars](https://img.shields.io/github/stars/modelcontextprotocol/registry) |"
         confidence: high
+    - id: discovery__github__modelcontextprotocol__registry__awesome-list__punkpeye__awesome-mcp-servers
+      discovered_at: "2026-12-14T04:13:31.252Z"
+      source:
+        type: awesome-list
+        name: punkpeye/awesome-mcp-servers
+        url: https://github.com/punkpeye/awesome-mcp-servers
+        repository: punkpeye/awesome-mcp-servers
+      extraction:
+        mode: scraped
+        section_path:
+          - Server Implementations
+          - 📂 <a name="browser-automation"></a>Browser Automation
+        anchor_text: MCP Registry
+        extracted_url: https://registry.modelcontextprotocol.io
+        surrounding_text: "- [maemreyo/zamery-browser](https://github.com/maemreyo/zamery-browser) [![maemreyo/zamery-browser MCP server](https://glama.ai/mcp/servers/maemreyo/zamery-browser/badges/score.svg)](https://glama.ai/mcp/servers/maemreyo/zamery-browser) 📇 🏠 🍎 - Use the Firefox you already use, including logged-in tabs, while agents can access only tabs or tab groups you explicitly share. [npm](https://www.npmjs.com/package/@zamery/browser-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.maemreyo%2Fzamery-browser)"
+        confidence: high
 metadata:
   github:
     stars: 7308
@@ -67,7 +83,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-05-06T22:12:15.631Z"
+    updated_at: "2026-12-14T04:13:31.254Z"
     cause: null
     next_retry_at: null
   stars:
@@ -77,7 +93,7 @@ processing:
     next_retry_at: null
   categorize:
     status: skipped
-    updated_at: "2026-12-10T04:15:18.032Z"
+    updated_at: "2026-12-14T04:13:36.945Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

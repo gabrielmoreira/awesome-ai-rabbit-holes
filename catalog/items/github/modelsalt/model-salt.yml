@@ -1,0 +1,87 @@
+id: github__modelsalt__model-salt
+kind: github-repo
+name: modelsalt/model-salt
+canonical_url: https://github.com/modelsalt/model-salt
+identity:
+  github_repo: modelsalt/model-salt
+provenance:
+  discoveries:
+    - id: discovery__github__modelsalt__model-salt__awesome-list__mobinx__awesome-mcp-list
+      discovered_at: "2026-12-14T04:13:31.252Z"
+      source:
+        type: awesome-list
+        name: MobinX/awesome-mcp-list
+        url: https://github.com/mobinx/awesome-mcp-list
+        repository: MobinX/awesome-mcp-list
+      extraction:
+        mode: parsed
+        section_path:
+          - Contributing
+          - 🎨 Art & Culture
+        anchor_text: modelsalt/model-salt
+        extracted_url: https://github.com/modelsalt/model-salt
+        surrounding_text: "-   **[modelsalt/model-salt](https://github.com/modelsalt/model-salt)** [![GitHub stars](https://img.shields.io/github/stars/modelsalt/model-salt?style=social)](https://github.com/modelsalt/model-salt): Gives the model randomness from outside it, so one prompt gives different pictures, stories, names and designs that still do what you asked."
+        confidence: high
+    - id: discovery__github__modelsalt__model-salt__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-12-14T04:13:31.252Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - MCP Servers and Directories
+        anchor_text: Model Salt
+        extracted_url: https://github.com/modelsalt/model-salt
+        surrounding_text: "- **[Model Salt](https://github.com/modelsalt/model-salt)** – An MCP server with one tool: before a creative task the model calls it and gets back a few choices to settle this time, drawn from randomness outside the model (atmospheric and quantum noise), so one prompt gives different answers that still do what was asked."
+        confidence: high
+metadata:
+  github:
+    stars: null
+    forks: null
+    license: null
+    archived: null
+    full_name: null
+    html_url: null
+    created_at: null
+    pushed_at: null
+    description: null
+    homepage: null
+    topics: null
+    last_checked_at: null
+    readme: null
+insights:
+  summary: null
+  why_it_matters: null
+  mental_damage: null
+  tags: []
+  confidence: null
+curation:
+  status: pending
+  reason: null
+  evidence: []
+placement:
+  primary_category: null
+  section: null
+lifecycle:
+  status: curated
+  reason: null
+processing:
+  discover:
+    status: done
+    updated_at: "2026-12-14T04:13:31.255Z"
+    cause: null
+    next_retry_at: null
+  stars:
+    status: pending
+    updated_at: null
+    cause: null
+  categorize:
+    status: skipped
+    updated_at: "2026-12-14T04:13:36.945Z"
+    cause:
+      type: missing_metadata
+      message: Item is not ready for categorization
+    next_retry_at: null

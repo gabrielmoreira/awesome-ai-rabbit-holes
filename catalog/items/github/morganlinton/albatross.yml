@@ -22,6 +22,22 @@ provenance:
         extracted_url: https://github.com/morganlinton/albatross
         surrounding_text: "| [Albatross](https://github.com/morganlinton/Albatross) | ★ 232 | Rust | 2026-09-23 | Open source, terminal-first AI coding agent with fully transparent multi-model routing. Local (Ollama, LM Studio, MLX, llama.cpp) or cloud, your keys, one TUI. No black box. |"
         confidence: high
+    - id: discovery__github__morganlinton__albatross__awesome-list__appitstudio__awesome-jev
+      discovered_at: "2026-12-14T04:13:31.252Z"
+      source:
+        type: awesome-list
+        name: AppitStudio/awesome-jev
+        url: https://github.com/appitstudio/awesome-jev
+        repository: AppitStudio/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Community projects
+          - Apps powered by Jev
+        anchor_text: Albatross
+        extracted_url: https://github.com/morganlinton/albatross
+        surrounding_text: "- [Albatross](https://github.com/morganlinton/Albatross) - `Open source` · `Free source build` · `BYOK`. Terminal-first coding harness (bring your own model, key or MCP server) with an experimental Jev Mode that puts TypeSafe's decision model before the main LLM. [Project guide](community/projects/apps/albatross.md)."
+        confidence: high
 metadata:
   github:
     stars: 234
@@ -58,7 +74,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.469Z"
+    updated_at: "2026-12-14T04:13:31.255Z"
     cause: null
     next_retry_at: null
   stars:
@@ -67,7 +83,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-10T04:15:18.032Z"
+    updated_at: "2026-12-14T04:13:36.945Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

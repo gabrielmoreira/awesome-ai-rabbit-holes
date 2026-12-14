@@ -22,6 +22,21 @@ provenance:
         extracted_url: https://github.com/mohammadhijjawi97/since-cutoff
         surrounding_text: "-   **[MohammadHijjawi97/since-cutoff](https://github.com/MohammadHijjawi97/since-cutoff)** [![GitHub stars](https://img.shields.io/github/stars/MohammadHijjawi97/since-cutoff?style=social)](https://github.com/MohammadHijjawi97/since-cutoff): Tells a coding agent what changed in a Python library's public API since its model's training cutoff, for one PyPI package (`api_changes`) or every pinned dependency of a project (`project_changes`), read statically with no model calls or API key and run with `uvx since-cutoff@latest mcp`."
         confidence: high
+    - id: discovery__github__mohammadhijjawi97__since-cutoff__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-12-14T04:13:31.252Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - CLI Tools
+        anchor_text: since-cutoff
+        extracted_url: https://github.com/mohammadhijjawi97/since-cutoff
+        surrounding_text: "- **[since-cutoff](https://github.com/MohammadHijjawi97/since-cutoff)** – Finds which APIs of your pinned Python dependencies changed after a coding model's training cutoff, tests whether the model gets them wrong, and writes AGENTS.md/CLAUDE.md notes kept only if a type checker verifies them. `uvx since-cutoff scan` needs no API key. MIT."
+        confidence: high
 metadata:
   github:
     stars: 4
@@ -60,7 +75,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.468Z"
+    updated_at: "2026-12-14T04:13:31.255Z"
     cause: null
     next_retry_at: null
   stars:
@@ -69,7 +84,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-10T04:15:18.032Z"
+    updated_at: "2026-12-14T04:13:36.945Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

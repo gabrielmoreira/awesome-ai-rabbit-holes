@@ -37,6 +37,22 @@ provenance:
         extracted_url: https://github.com/tylerjharden/ailerix
         surrounding_text: "| [ailerix](https://github.com/tylerjharden/ailerix) | ★ 2 | TypeScript | 2026-09-19 | Type-safe model router. Jev (System One) banks each request to a typed catalog route. |"
         confidence: high
+    - id: discovery__github__tylerjharden__ailerix__awesome-list__appitstudio__awesome-jev
+      discovered_at: "2026-12-14T04:13:31.252Z"
+      source:
+        type: awesome-list
+        name: AppitStudio/awesome-jev
+        url: https://github.com/appitstudio/awesome-jev
+        repository: AppitStudio/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Community projects
+          - Apps powered by Jev
+        anchor_text: Ailerix by tylerjharden (OpenAI-compatible model router where Jev classifies each request before a cost frontier picks the model)
+        extracted_url: https://github.com/tylerjharden/ailerix
+        surrounding_text: "- [Ailerix by tylerjharden (OpenAI-compatible model router where Jev classifies each request before a cost frontier picks the model)](https://github.com/tylerjharden/ailerix) - `Source available` · `Pricing unverified` · `Commercial`. A hosted model router with one public model slug, `ailerix/auto`. Jev sorts each request into one of seven task families (intelligence, coding, agents, vision, factual, long context, professional), then a cost-per-task walk along an Artificial Analysis snapshot picks the model. It offers OpenAI-style chat, a route endpoint that returns the decision, a System One-compatible endpoint, an OAuth MCP server, a playground and a Cursor plugin. Developer preview. [Project guide](community/projects/apps/ailerix.md)."
+        confidence: high
 metadata:
   github:
     stars: 2
@@ -73,7 +89,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.427Z"
+    updated_at: "2026-12-14T04:13:31.253Z"
     cause: null
     next_retry_at: null
   stars:
@@ -82,7 +98,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-10T04:15:18.034Z"
+    updated_at: "2026-12-14T04:13:36.948Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

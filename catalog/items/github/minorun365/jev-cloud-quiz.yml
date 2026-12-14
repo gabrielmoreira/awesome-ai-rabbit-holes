@@ -21,6 +21,22 @@ provenance:
         extracted_url: https://github.com/minorun365/jev-cloud-quiz
         surrounding_text: "- [jev-cloud-quiz](https://github.com/minorun365/jev-cloud-quiz) ([site](https://dxtmc35dbmyei.cloudfront.net/)) - 三大クラウドの機能名を、TypeSafe AI の System One モデル Jev が確率つきで判定するデモ."
         confidence: high
+    - id: discovery__github__minorun365__jev-cloud-quiz__awesome-list__appitstudio__awesome-jev
+      discovered_at: "2026-12-14T04:13:31.252Z"
+      source:
+        type: awesome-list
+        name: AppitStudio/awesome-jev
+        url: https://github.com/appitstudio/awesome-jev
+        repository: AppitStudio/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Community projects
+          - Apps powered by Jev
+        anchor_text: Jev Cloud Quiz (Japanese web demo where Jev guesses whether a feature name is AWS, Azure or Google Cloud)
+        extracted_url: https://github.com/minorun365/jev-cloud-quiz
+        surrounding_text: "- [Jev Cloud Quiz (Japanese web demo where Jev guesses whether a feature name is AWS, Azure or Google Cloud)](https://github.com/minorun365/jev-cloud-quiz) - `Open source` · `Free`. Japanese demo: pick one of 30 cloud feature names with brand words removed, and Jev returns a probability for AWS, Azure and Google Cloud, drawn as three bars. Ambiguous names show visibly split confidence. [Project guide](community/projects/apps/jev-cloud-quiz.md)."
+        confidence: high
 metadata:
   github:
     stars: 2
@@ -57,7 +73,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.468Z"
+    updated_at: "2026-12-14T04:13:31.254Z"
     cause: null
     next_retry_at: null
   stars:
@@ -66,7 +82,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-10T04:15:18.032Z"
+    updated_at: "2026-12-14T04:13:36.945Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization
