@@ -22,6 +22,22 @@ provenance:
         extracted_url: https://github.com/nhost/nhost
         surrounding_text: "-   **[nhost/nhost](https://github.com/nhost/nhost)** [![GitHub stars](https://img.shields.io/github/stars/nhost/nhost?style=social)](https://github.com/nhost/nhost): Postgres backend with two MCP servers, one for coding agents to inspect the schema, run GraphQL queries and manage migrations, and one that lets your app's users query their own data through AI assistants."
         confidence: high
+    - id: discovery__github__nhost__nhost__awesome-list__punkpeye__awesome-mcp-servers
+      discovered_at: "2026-12-17T04:13:09.078Z"
+      source:
+        type: awesome-list
+        name: punkpeye/awesome-mcp-servers
+        url: https://github.com/punkpeye/awesome-mcp-servers
+        repository: punkpeye/awesome-mcp-servers
+      extraction:
+        mode: parsed
+        section_path:
+          - Server Implementations
+          - 🗄️ <a name="databases"></a>Databases
+        anchor_text: nhost/nhost
+        extracted_url: https://github.com/nhost/nhost
+        surrounding_text: "- [nhost/nhost](https://github.com/nhost/nhost/tree/main/cli) [![nhost/nhost MCP server](https://glama.ai/mcp/servers/nhost/nhost/badges/score.svg)](https://glama.ai/mcp/servers/nhost/nhost) 🏎️ 🏠 🎖️ - Official Nhost MCP server, bundled with the Nhost CLI. Lets AI coding assistants read your GraphQL schema, run the queries and mutations you allow, manage permissions and migrations, update Nhost Cloud project config, and search the docs."
+        confidence: high
 metadata:
   github:
     stars: 9330
@@ -58,7 +74,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.470Z"
+    updated_at: "2026-12-17T04:13:09.079Z"
     cause: null
     next_retry_at: null
   stars:
@@ -67,7 +83,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-14T04:13:36.945Z"
+    updated_at: "2026-12-17T04:13:14.284Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

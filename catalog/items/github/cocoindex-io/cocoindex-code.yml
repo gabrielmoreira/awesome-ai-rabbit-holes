@@ -36,6 +36,22 @@ provenance:
         extracted_url: https://github.com/cocoindex-io/cocoindex-code
         surrounding_text: "- **[CocoIndex Code](https://github.com/cocoindex-io/cocoindex-code)** – AST/tree-sitter code search MCP server that indexes a codebase and returns compact, relevant snippets to reduce coding-agent context usage."
         confidence: high
+    - id: discovery__github__cocoindex-io__cocoindex-code__awesome-list__bradagi__awesome-cli-coding-agents
+      discovered_at: "2026-12-17T04:13:09.078Z"
+      source:
+        type: awesome-list
+        name: bradAGI/awesome-cli-coding-agents
+        url: https://github.com/bradagi/awesome-cli-coding-agents
+        repository: bradAGI/awesome-cli-coding-agents
+      extraction:
+        mode: parsed
+        section_path:
+          - Harnesses & orchestration
+          - Agent infrastructure
+        anchor_text: cocoindex-code
+        extracted_url: https://github.com/cocoindex-io/cocoindex-code
+        surrounding_text: "- **[cocoindex-code](https://github.com/cocoindex-io/cocoindex-code)** `⭐ 3k` — AST-based semantic code search for coding agents: `ccc` chunks the repo with tree-sitter, embeds the chunks locally or through a cloud model into sqlite-vec, re-indexes incrementally, and serves search and similar-code lookup through a CLI, an agent skill and a stdio MCP server (Claude Code, Codex, Cursor, OpenCode, any MCP client). Python; Apache-2.0."
+        confidence: high
 metadata:
   github:
     stars: 2732
@@ -95,7 +111,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-21T04:13:39.855Z"
+    updated_at: "2026-12-17T04:13:09.079Z"
     cause: null
     next_retry_at: null
   stars:
@@ -105,7 +121,7 @@ processing:
     next_retry_at: null
   categorize:
     status: skipped
-    updated_at: "2026-12-14T04:13:36.941Z"
+    updated_at: "2026-12-17T04:13:14.281Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

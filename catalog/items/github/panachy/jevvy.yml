@@ -37,6 +37,21 @@ provenance:
         extracted_url: https://github.com/panachy/jevvy
         surrounding_text: "- [**jevvy**](https://github.com/PanAchy/jevvy) — Jev-powered plugins for coding agents"
         confidence: high
+    - id: discovery__github__panachy__jevvy__awesome-list__hellogumbo__awesome-jev
+      discovered_at: "2026-12-17T04:13:09.078Z"
+      source:
+        type: awesome-list
+        name: hellogumbo/awesome-jev
+        url: https://github.com/hellogumbo/awesome-jev
+        repository: hellogumbo/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Agent tooling
+        anchor_text: jevvy
+        extracted_url: https://github.com/panachy/jevvy
+        surrounding_text: "- [jevvy](https://github.com/PanAchy/jevvy) - Jev-powered plugins for coding agents."
+        confidence: high
 metadata:
   github:
     stars: 19
@@ -75,7 +90,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.422Z"
+    updated_at: "2026-12-17T04:13:09.080Z"
     cause: null
     next_retry_at: null
   stars:
@@ -84,7 +99,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-14T04:13:36.946Z"
+    updated_at: "2026-12-17T04:13:14.284Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

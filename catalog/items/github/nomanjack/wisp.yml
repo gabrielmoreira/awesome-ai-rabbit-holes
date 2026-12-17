@@ -1,0 +1,87 @@
+id: github__nomanjack__wisp
+kind: github-repo
+name: nomanjack/wisp
+canonical_url: https://github.com/nomanjack/wisp
+identity:
+  github_repo: nomanjack/wisp
+provenance:
+  discoveries:
+    - id: discovery__github__nomanjack__wisp__awesome-list__hellogumbo__awesome-jev
+      discovered_at: "2026-12-17T04:13:09.078Z"
+      source:
+        type: awesome-list
+        name: hellogumbo/awesome-jev
+        url: https://github.com/hellogumbo/awesome-jev
+        repository: hellogumbo/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Applications
+        anchor_text: wisp
+        extracted_url: https://github.com/nomanjack/wisp
+        surrounding_text: "- [wisp](https://github.com/nomanjack/wisp) - Wisp is a content-aware (using jev by typesafe) video player that softly fades the edges of a video into the page, giving the picture a dreamy feel."
+        confidence: high
+    - id: discovery__github__nomanjack__wisp__awesome-list__appitstudio__awesome-jev
+      discovered_at: "2026-12-17T04:13:09.078Z"
+      source:
+        type: awesome-list
+        name: AppitStudio/awesome-jev
+        url: https://github.com/appitstudio/awesome-jev
+        repository: AppitStudio/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Community projects
+          - Apps powered by Jev
+        anchor_text: Wisp (content-aware video player that fades video edges into the page, keeping Jev-tracked people sharp)
+        extracted_url: https://github.com/nomanjack/wisp
+        surrounding_text: "- [Wisp (content-aware video player that fades video edges into the page, keeping Jev-tracked people sharp)](https://github.com/nomanjack/wisp) - `Open source` · `Free source build`. Local web video player that softly fades a video's edges into the page; optional focus tracks built with Jev's image questions mark people, animals and faces ahead of time so the fade opens around them, and a QA tool asks Jev whether subjects stayed visible. [Project guide](community/projects/apps/wisp-video-player.md)."
+        confidence: high
+metadata:
+  github:
+    stars: null
+    forks: null
+    license: null
+    archived: null
+    full_name: null
+    html_url: null
+    created_at: null
+    pushed_at: null
+    description: null
+    homepage: null
+    topics: null
+    last_checked_at: null
+    readme: null
+insights:
+  summary: null
+  why_it_matters: null
+  mental_damage: null
+  tags: []
+  confidence: null
+curation:
+  status: pending
+  reason: null
+  evidence: []
+placement:
+  primary_category: null
+  section: null
+lifecycle:
+  status: curated
+  reason: null
+processing:
+  discover:
+    status: done
+    updated_at: "2026-12-17T04:13:09.079Z"
+    cause: null
+    next_retry_at: null
+  stars:
+    status: pending
+    updated_at: null
+    cause: null
+  categorize:
+    status: skipped
+    updated_at: "2026-12-17T04:13:14.284Z"
+    cause:
+      type: missing_metadata
+      message: Item is not ready for categorization
+    next_retry_at: null

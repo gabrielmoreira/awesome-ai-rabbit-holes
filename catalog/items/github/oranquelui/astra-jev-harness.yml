@@ -21,6 +21,21 @@ provenance:
         extracted_url: https://github.com/oranquelui/astra-jev-harness
         surrounding_text: "- [**astra-jev-harness**](https://github.com/Oranquelui/astra-jev-harness) — The default \\`batch\\` policy retains an entire batch when any judgment is uncertain. The experimental \\`select --policy per-file\\` retains uncertain/unjudged files while omitting confidently irrelevant siblings. Dependencies and the global no-match fallback still apply. Compare before changing policy; fewer bytes alone do not establish correctness."
         confidence: high
+    - id: discovery__github__oranquelui__astra-jev-harness__awesome-list__hellogumbo__awesome-jev
+      discovered_at: "2026-12-17T04:13:09.078Z"
+      source:
+        type: awesome-list
+        name: hellogumbo/awesome-jev
+        url: https://github.com/hellogumbo/awesome-jev
+        repository: hellogumbo/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Agent tooling
+        anchor_text: astra-jev-harness
+        extracted_url: https://github.com/oranquelui/astra-jev-harness
+        surrounding_text: "- [astra-jev-harness](https://github.com/Oranquelui/astra-jev-harness) - Agent Skills for Codex Desktop and Claude Code, plus a Codex CLI harness. Jev-assisted context selection. / Codex Desktop・Claude Code向けAgent SkillsとCodex CLI用ハーネス。Jevでコンテキストを選別。"
+        confidence: high
 metadata:
   github:
     stars: 3
@@ -57,7 +72,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.471Z"
+    updated_at: "2026-12-17T04:13:09.080Z"
     cause: null
     next_retry_at: null
   stars:
@@ -66,7 +81,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-14T04:13:36.946Z"
+    updated_at: "2026-12-17T04:13:14.284Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

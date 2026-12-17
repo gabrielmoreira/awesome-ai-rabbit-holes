@@ -1,0 +1,88 @@
+id: github__aeonfun__diel-cloud
+kind: github-repo
+name: aeonfun/diel-cloud
+canonical_url: https://github.com/aeonfun/diel-cloud
+identity:
+  github_repo: aeonfun/diel-cloud
+provenance:
+  discoveries:
+    - id: discovery__github__aeonfun__diel-cloud__awesome-list__bradagi__awesome-cli-coding-agents
+      discovered_at: "2026-12-17T04:13:09.078Z"
+      source:
+        type: awesome-list
+        name: bradAGI/awesome-cli-coding-agents
+        url: https://github.com/bradagi/awesome-cli-coding-agents
+        repository: bradAGI/awesome-cli-coding-agents
+      extraction:
+        mode: parsed
+        section_path:
+          - Harnesses & orchestration
+          - Orchestrators & autonomous loops
+        anchor_text: Aeon
+        extracted_url: https://github.com/aeonfun/aeon
+        surrounding_text: "- **[Aeon](https://github.com/aeonfun/aeon)** `⭐ 807` — Autonomous agent framework that runs unattended on GitHub Actions; dispatches skills to six coding-agent harnesses behind one Claude-Code-shaped contract (Claude Code, Grok, Codex, Pi, Vibe, Kimi) on cron or reactive triggers, with quality scoring (1–5 via Haiku), git-persisted memory, a self-healing loop that rewrites underperforming skills, and an MCP server exposing every skill as a tool. 60+ skills across research, dev, crypto, and productivity. MIT."
+        confidence: high
+    - id: discovery__github__aeonfun__diel-cloud__awesome-list__mobinx__awesome-mcp-list
+      discovered_at: "2026-12-17T04:13:09.078Z"
+      source:
+        type: awesome-list
+        name: MobinX/awesome-mcp-list
+        url: https://github.com/mobinx/awesome-mcp-list
+        repository: MobinX/awesome-mcp-list
+      extraction:
+        mode: parsed
+        section_path:
+          - Contributing
+          - 🤖 AI Agents & Frameworks
+        anchor_text: aeonfun/aeon
+        extracted_url: https://github.com/aeonfun/aeon
+        surrounding_text: "-   **[aeonfun/aeon](https://github.com/aeonfun/aeon)** [![GitHub stars](https://img.shields.io/github/stars/aeonfun/aeon?style=social)](https://github.com/aeonfun/aeon): Open-source autonomous agent framework that runs scheduled skills on GitHub Actions, with a hosted MCP server for managing skills, runs, memory and settings from chat."
+        confidence: high
+metadata:
+  github:
+    stars: null
+    forks: null
+    license: null
+    archived: null
+    full_name: null
+    html_url: null
+    created_at: null
+    pushed_at: null
+    description: null
+    homepage: null
+    topics: null
+    last_checked_at: null
+    readme: null
+insights:
+  summary: null
+  why_it_matters: null
+  mental_damage: null
+  tags: []
+  confidence: null
+curation:
+  status: pending
+  reason: null
+  evidence: []
+placement:
+  primary_category: null
+  section: null
+lifecycle:
+  status: curated
+  reason: null
+processing:
+  discover:
+    status: done
+    updated_at: "2026-12-17T04:13:09.079Z"
+    cause: null
+    next_retry_at: null
+  stars:
+    status: pending
+    updated_at: null
+    cause: null
+  categorize:
+    status: skipped
+    updated_at: "2026-12-17T04:13:14.279Z"
+    cause:
+      type: missing_metadata
+      message: Item is not ready for categorization
+    next_retry_at: null

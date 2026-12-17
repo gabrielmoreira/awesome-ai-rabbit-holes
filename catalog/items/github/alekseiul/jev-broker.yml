@@ -22,6 +22,37 @@ provenance:
         extracted_url: https://github.com/alekseiul/jev-broker
         surrounding_text: "- [jev-broker](https://github.com/AlekseiUL/jev-broker) - Local HTTP MCP broker for Hermes agents: validate questions, call TypeSafe Jev via OpenRouter, return structured judgments (agent still decides). [Project guide](community/projects/tools/alekseiul-jev-broker.md)."
         confidence: high
+    - id: discovery__github__alekseiul__jev-broker__awesome-list__hellogumbo__awesome-jev
+      discovered_at: "2026-12-17T04:13:09.078Z"
+      source:
+        type: awesome-list
+        name: hellogumbo/awesome-jev
+        url: https://github.com/hellogumbo/awesome-jev
+        repository: hellogumbo/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Agent tooling
+        anchor_text: jev-broker
+        extracted_url: https://github.com/alekseiul/jev-broker
+        surrounding_text: "- [jev-broker](https://github.com/AlekseiUL/jev-broker) - JEV Broker: TypeSafe JEV via OpenRouter for Hermes agents | JEV через OpenRouter для агентов Hermes."
+        confidence: high
+    - id: discovery__github__alekseiul__jev-broker__awesome-list__yibie__awesome-jev
+      discovered_at: "2026-12-17T04:13:09.078Z"
+      source:
+        type: awesome-list
+        name: yibie/awesome-jev
+        url: https://github.com/yibie/awesome-jev
+        repository: yibie/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Full list
+          - Infra / SDKs / Integrations
+        anchor_text: JEV Broker
+        extracted_url: https://github.com/alekseiul/jev-broker
+        surrounding_text: "- [JEV Broker](https://github.com/AlekseiUL/jev-broker) ![stars](https://img.shields.io/github/stars/AlekseiUL/jev-broker?style=flat-square&label=%E2%98%85) - MCP tool: a local HTTP server for agents on Hermes where the agent collects its own evidence before asking, published as a standalone version of a working setup rather than a copy of one."
+        confidence: high
 metadata:
   github:
     stars: 1
@@ -69,7 +100,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.447Z"
+    updated_at: "2026-12-17T04:13:09.079Z"
     cause: null
     next_retry_at: null
   stars:
@@ -79,7 +110,7 @@ processing:
     next_retry_at: null
   categorize:
     status: skipped
-    updated_at: "2026-12-14T04:13:36.940Z"
+    updated_at: "2026-12-17T04:13:14.280Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

@@ -1,0 +1,87 @@
+id: github__onlyreadai__onlyread
+kind: github-repo
+name: onlyreadai/onlyread
+canonical_url: https://github.com/onlyreadai/onlyread
+identity:
+  github_repo: onlyreadai/onlyread
+provenance:
+  discoveries:
+    - id: discovery__github__onlyreadai__onlyread__awesome-list__yibie__awesome-jev
+      discovered_at: "2026-12-17T04:13:09.078Z"
+      source:
+        type: awesome-list
+        name: yibie/awesome-jev
+        url: https://github.com/yibie/awesome-jev
+        repository: yibie/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Full list
+          - Verification & Guardrails
+        anchor_text: OnlyRead
+        extracted_url: https://github.com/onlyreadai/onlyread
+        surrounding_text: "- [OnlyRead](https://github.com/onlyreadai/onlyread) ![type: extension](https://img.shields.io/badge/type-extension-4B5563?style=flat-square) ![stars](https://img.shields.io/github/stars/onlyreadai/onlyread?style=flat-square&label=%E2%98%85) - Browser agent security: asks Jev one `Noul` per request an AI agent's browser sends to a guarded site (does it create, modify or delete data?), lets clear reads through, refuses clear writes, and sends the uncertain band to a review model, refusing anything still unsure."
+        confidence: high
+    - id: discovery__github__onlyreadai__onlyread__awesome-list__cobanov__awesome-jev
+      discovered_at: "2026-12-17T04:13:09.078Z"
+      source:
+        type: awesome-list
+        name: cobanov/awesome-jev
+        url: https://github.com/cobanov/awesome-jev
+        repository: cobanov/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Agents, coding, and guardrails
+        anchor_text: OnlyRead
+        extracted_url: https://github.com/onlyreadai/onlyread
+        surrounding_text: "- [OnlyRead](https://github.com/onlyreadai/onlyread) - Chrome extension that keeps AI agents read-only on the sites you pick: Jev judges whether each request it can't settle locally would change data, code blocks the ones that would and sends uncertain ones to a second model, and anything still unsure, or any judge failure, is refused."
+        confidence: high
+metadata:
+  github:
+    stars: null
+    forks: null
+    license: null
+    archived: null
+    full_name: null
+    html_url: null
+    created_at: null
+    pushed_at: null
+    description: null
+    homepage: null
+    topics: null
+    last_checked_at: null
+    readme: null
+insights:
+  summary: null
+  why_it_matters: null
+  mental_damage: null
+  tags: []
+  confidence: null
+curation:
+  status: pending
+  reason: null
+  evidence: []
+placement:
+  primary_category: null
+  section: null
+lifecycle:
+  status: curated
+  reason: null
+processing:
+  discover:
+    status: done
+    updated_at: "2026-12-17T04:13:09.080Z"
+    cause: null
+    next_retry_at: null
+  stars:
+    status: pending
+    updated_at: null
+    cause: null
+  categorize:
+    status: skipped
+    updated_at: "2026-12-17T04:13:14.284Z"
+    cause:
+      type: missing_metadata
+      message: Item is not ready for categorization
+    next_retry_at: null

@@ -22,6 +22,22 @@ provenance:
         extracted_url: https://github.com/ojusave/beat-jev
         surrounding_text: "| [beat-jev](https://github.com/ojusave/beat-jev) | ★ 0 | TypeScript | 2026-09-20 | Penalty shootout powered by Render Workflows, TypeSafe Jev, and Render Postgres. |"
         confidence: high
+    - id: discovery__github__ojusave__beat-jev__awesome-list__appitstudio__awesome-jev
+      discovered_at: "2026-12-17T04:13:09.078Z"
+      source:
+        type: awesome-list
+        name: AppitStudio/awesome-jev
+        url: https://github.com/appitstudio/awesome-jev
+        repository: AppitStudio/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Community projects
+          - Apps powered by Jev
+        anchor_text: Beat Jev
+        extracted_url: https://github.com/ojusave/beat-jev
+        surrounding_text: "- [Beat Jev](https://github.com/ojusave/beat-jev) - `Open source` · `Free source build` · `BYOK`. Penalty shootout against TypeSafe Jev on Render Workflows with Python and TypeScript examples. [Project guide](community/projects/apps/beat-jev.md)."
+        confidence: high
 metadata:
   github:
     stars: null
@@ -58,7 +74,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.470Z"
+    updated_at: "2026-12-17T04:13:09.080Z"
     cause: null
     next_retry_at: null
   stars:
@@ -67,7 +83,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-14T04:13:36.946Z"
+    updated_at: "2026-12-17T04:13:14.284Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

@@ -22,6 +22,22 @@ provenance:
         extracted_url: https://nobodywho.ai/posts/jev-in-25-lines
         surrounding_text: "- [Jev in 25 Lines of Python](https://www.nobodywho.ai/posts/jev-in-25-lines/) - Blog + HN thread (464 points, 139 comments): builds the smallest working Jev loop in Python, and the thread argues over whether the decision step needs a dedicated model at all."
         confidence: high
+    - id: discovery__github__nobodywho-ooo__nobodywho__awesome-list__tensorchord__awesome-llmops
+      discovered_at: "2026-12-17T04:13:09.078Z"
+      source:
+        type: awesome-list
+        name: tensorchord/Awesome-LLMOps
+        url: https://github.com/tensorchord/awesome-llmops
+        repository: tensorchord/Awesome-LLMOps
+      extraction:
+        mode: parsed
+        section_path:
+          - Serving
+          - Large Model Serving
+        anchor_text: NobodyWho
+        extracted_url: https://github.com/nobodywho-ooo/nobodywho
+        surrounding_text: "| [NobodyWho](https://github.com/nobodywho-ooo/nobodywho) | On-device LLM inference engine (Rust / llama.cpp) to embed local models directly in games and apps, with Godot / Flutter / React Native / Swift bindings; streaming, embeddings, tool calling, GBNF-structured output, and STT/TTS. | ![GitHub Badge](https://img.shields.io/github/stars/nobodywho-ooo/nobodywho.svg?style=flat-square) |"
+        confidence: high
 metadata:
   github:
     stars: 1512
@@ -58,7 +74,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.470Z"
+    updated_at: "2026-12-17T04:13:09.079Z"
     cause: null
     next_retry_at: null
   stars:
@@ -67,7 +83,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-14T04:13:36.946Z"
+    updated_at: "2026-12-17T04:13:14.284Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization
