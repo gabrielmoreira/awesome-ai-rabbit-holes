@@ -22,6 +22,22 @@ provenance:
         extracted_url: https://github.com/pixeltable/pixeltable
         surrounding_text: "- [Pixeltable](https://github.com/pixeltable/pixeltable): Declarative multimodal AI data engine providing versioned tables, computed columns, and native LangChain VectorStore (`langchain-pixeltable`) and LangGraph memory store (`langgraph-store-pixeltable`) integrations. [![GitHub Repo stars](https://img.shields.io/github/stars/pixeltable/pixeltable?style=social)](https://github.com/pixeltable/pixeltable)"
         confidence: high
+    - id: discovery__github__pixeltable__pixeltable__awesome-list__tensorchord__awesome-llmops
+      discovered_at: "2026-12-21T04:12:57.919Z"
+      source:
+        type: awesome-list
+        name: tensorchord/Awesome-LLMOps
+        url: https://github.com/tensorchord/awesome-llmops
+        repository: tensorchord/Awesome-LLMOps
+      extraction:
+        mode: parsed
+        section_path:
+          - Data
+          - Data Storage
+        anchor_text: Pixeltable
+        extracted_url: https://github.com/pixeltable/pixeltable
+        surrounding_text: "| [Pixeltable](https://github.com/pixeltable/pixeltable) | Declarative multimodal AI data engine for versioned tables, computed columns, and vector search. | ![GitHub Badge](https://img.shields.io/github/stars/pixeltable/pixeltable.svg?style=flat-square) |"
+        confidence: high
 metadata:
   github:
     stars: 1634
@@ -58,7 +74,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.472Z"
+    updated_at: "2026-12-21T04:12:57.921Z"
     cause: null
     next_retry_at: null
   stars:
@@ -67,7 +83,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-17T04:13:14.284Z"
+    updated_at: "2026-12-21T04:13:03.271Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

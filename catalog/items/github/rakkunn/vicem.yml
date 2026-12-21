@@ -1,0 +1,87 @@
+id: github__rakkunn__vicem
+kind: github-repo
+name: rakkunn/vicem
+canonical_url: https://github.com/rakkunn/vicem
+identity:
+  github_repo: rakkunn/vicem
+provenance:
+  discoveries:
+    - id: discovery__github__rakkunn__vicem__awesome-list__mobinx__awesome-mcp-list
+      discovered_at: "2026-12-21T04:12:57.919Z"
+      source:
+        type: awesome-list
+        name: MobinX/awesome-mcp-list
+        url: https://github.com/mobinx/awesome-mcp-list
+        repository: MobinX/awesome-mcp-list
+      extraction:
+        mode: parsed
+        section_path:
+          - Contributing
+          - 💻 Developer Tools
+        anchor_text: RAKKUNN/vicem
+        extracted_url: https://github.com/rakkunn/vicem
+        surrounding_text: "-   **[RAKKUNN/vicem](https://github.com/RAKKUNN/vicem)** [![GitHub stars](https://img.shields.io/github/stars/RAKKUNN/vicem?style=social)](https://github.com/RAKKUNN/vicem): Zero-dependency cross-agent context handoff baton (`.vicem/BATON.md`), deterministic AST code skeletonizer, and local stdio MCP server (`vicem_expand_symbol`, `vicem_handoff`) for lossless symbol rehydration across Claude Code, Codex, Cursor, and Gemini CLI."
+        confidence: high
+    - id: discovery__github__rakkunn__vicem__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-12-21T04:12:57.919Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - MCP Servers and Directories
+        anchor_text: Vicem
+        extracted_url: https://github.com/rakkunn/vicem
+        surrounding_text: "- **[Vicem](https://github.com/RAKKUNN/vicem)** – Zero-dependency context baton, local MCP server, and guided handoff GUI that compacts coding sessions by 80–99% via deterministic AST code skeletonization (with lossless on-demand `vicem_rehydrate`) and relays work across Claude Code, Codex CLI, Cursor, Windsurf, and Gemini CLI. MIT."
+        confidence: high
+metadata:
+  github:
+    stars: null
+    forks: null
+    license: null
+    archived: null
+    full_name: null
+    html_url: null
+    created_at: null
+    pushed_at: null
+    description: null
+    homepage: null
+    topics: null
+    last_checked_at: null
+    readme: null
+insights:
+  summary: null
+  why_it_matters: null
+  mental_damage: null
+  tags: []
+  confidence: null
+curation:
+  status: pending
+  reason: null
+  evidence: []
+placement:
+  primary_category: null
+  section: null
+lifecycle:
+  status: curated
+  reason: null
+processing:
+  discover:
+    status: done
+    updated_at: "2026-12-21T04:12:57.922Z"
+    cause: null
+    next_retry_at: null
+  stars:
+    status: pending
+    updated_at: null
+    cause: null
+  categorize:
+    status: skipped
+    updated_at: "2026-12-21T04:13:03.271Z"
+    cause:
+      type: missing_metadata
+      message: Item is not ready for categorization
+    next_retry_at: null

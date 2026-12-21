@@ -22,6 +22,21 @@ provenance:
         extracted_url: https://github.com/psycgod/sage
         surrounding_text: "- [PsYcGoD/sage](https://github.com/PsYcGoD/sage) [![PsYcGoD/sage MCP server](https://glama.ai/mcp/servers/PsYcGoD/sage/badges/score.svg)](https://glama.ai/mcp/servers/PsYcGoD/sage) 📇 🏠 🍎 🪟 🐧 - Local-first CLI and MCP wrapper for AI coding agents. Routes shell commands through `sage run --`, stores command history locally, and returns compressed terminal output to reduce context noise."
         confidence: high
+    - id: discovery__github__psycgod__sage__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-12-21T04:12:57.919Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - CLI Tools
+        anchor_text: SAGE
+        extracted_url: https://github.com/psycgod/sage
+        surrounding_text: "- **[SAGE](https://github.com/PsYcGoD/sage)** – Local-first CLI and MCP wrapper for AI coding agents that records command history locally and returns compressed terminal output."
+        confidence: high
 metadata:
   github:
     stars: null
@@ -59,7 +74,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-08-06T05:06:55.630Z"
+    updated_at: "2026-12-21T04:12:57.921Z"
     cause: null
     next_retry_at: null
   stars:
@@ -68,7 +83,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-17T04:13:14.284Z"
+    updated_at: "2026-12-21T04:13:03.271Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

@@ -1,0 +1,88 @@
+id: github__pusucip25__local-decider
+kind: github-repo
+name: pusucip25/local-decider
+canonical_url: https://github.com/pusucip25/local-decider
+identity:
+  github_repo: pusucip25/local-decider
+provenance:
+  discoveries:
+    - id: discovery__github__pusucip25__local-decider__awesome-list__heyjunpenn__awesome-jev
+      discovered_at: "2026-12-21T04:12:57.919Z"
+      source:
+        type: awesome-list
+        name: heyjunpenn/awesome-jev
+        url: https://github.com/heyjunpenn/awesome-jev
+        repository: heyjunpenn/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Added today
+          - Agent tooling (239)
+        anchor_text: local-decider
+        extracted_url: https://github.com/pusucip25/local-decider
+        surrounding_text: "| [local-decider](https://github.com/pusucip25/local-decider) | ★ 0 | Python | 2026-10-19 | Experimental pre-action gate that applies deterministic rules before asking Jev or a local compatible model whether an unresolved tool action should proceed or require confirmation. |"
+        confidence: high
+    - id: discovery__github__pusucip25__local-decider__awesome-list__yibie__awesome-jev
+      discovered_at: "2026-12-21T04:12:57.919Z"
+      source:
+        type: awesome-list
+        name: yibie/awesome-jev
+        url: https://github.com/yibie/awesome-jev
+        repository: yibie/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Full list
+          - Verification & Guardrails
+        anchor_text: local-decider
+        extracted_url: https://github.com/pusucip25/local-decider
+        surrounding_text: "- [local-decider](https://github.com/pusucip25/local-decider) ![type: self-hosted](https://img.shields.io/badge/type-self--hosted-4B5563?style=flat-square) ![stars](https://img.shields.io/github/stars/pusucip25/local-decider?style=flat-square&label=%E2%98%85) - Agent safety: a pre-action gate for a tool-using browser agent that runs a deterministic rule chain first and only asks Jev where no rule decides — anything a rule can settle is never sent to weights — emitting allow / confirm / block and swapping between hosted `jev-latest` and a local Jev-compatible port by one environment variable; on 112 labelled cases the rules alone resolve 61 and are correct on 58 (95.1%) with 0 false allows on irreversible tools, and the end state is read from the DOM rather than from the agent's own report."
+        confidence: high
+metadata:
+  github:
+    stars: null
+    forks: null
+    license: null
+    archived: null
+    full_name: null
+    html_url: null
+    created_at: null
+    pushed_at: null
+    description: null
+    homepage: null
+    topics: null
+    last_checked_at: null
+    readme: null
+insights:
+  summary: null
+  why_it_matters: null
+  mental_damage: null
+  tags: []
+  confidence: null
+curation:
+  status: pending
+  reason: null
+  evidence: []
+placement:
+  primary_category: null
+  section: null
+lifecycle:
+  status: curated
+  reason: null
+processing:
+  discover:
+    status: done
+    updated_at: "2026-12-21T04:12:57.921Z"
+    cause: null
+    next_retry_at: null
+  stars:
+    status: pending
+    updated_at: null
+    cause: null
+  categorize:
+    status: skipped
+    updated_at: "2026-12-21T04:13:03.271Z"
+    cause:
+      type: missing_metadata
+      message: Item is not ready for categorization
+    next_retry_at: null

@@ -38,6 +38,21 @@ provenance:
         extracted_url: https://github.com/radqnico/opencode-jev-compaction
         surrounding_text: "- [opencode-jev-compaction](https://github.com/radqnico/opencode-jev-compaction) ![stars](https://img.shields.io/github/stars/radqnico/opencode-jev-compaction?style=flat-square&label=%E2%98%85) - Replaces OpenCode compaction summaries with Jev keep/drop judgments that prune stale tool calls while preserving everything kept verbatim."
         confidence: high
+    - id: discovery__github__radqnico__opencode-jev-compaction__awesome-list__cobanov__awesome-jev
+      discovered_at: "2026-12-21T04:12:57.919Z"
+      source:
+        type: awesome-list
+        name: cobanov/awesome-jev
+        url: https://github.com/cobanov/awesome-jev
+        repository: cobanov/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Agents, coding, and guardrails
+        anchor_text: opencode-jev-compaction
+        extracted_url: https://github.com/radqnico/opencode-jev-compaction
+        surrounding_text: "- [opencode-jev-compaction](https://github.com/radqnico/opencode-jev-compaction) - Replaces OpenCode compaction summaries with Jev keep/drop judgments that prune stale tool calls while preserving everything kept verbatim."
+        confidence: high
 metadata:
   github:
     stars: 1
@@ -74,7 +89,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.423Z"
+    updated_at: "2026-12-21T04:12:57.921Z"
     cause: null
     next_retry_at: null
   stars:
@@ -83,7 +98,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-17T04:13:14.284Z"
+    updated_at: "2026-12-21T04:13:03.271Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

@@ -52,6 +52,22 @@ provenance:
         extracted_url: https://github.com/slavabars/decision-cascade
         surrounding_text: "- [decision-cascade](https://github.com/slavabars/decision-cascade) - Local runtime: an Apache-2.0 Python server that implements the `/v1/systemone` request shape for Noul, Choice, and Score over text, JSON, images, and video, with a cheap→strong cascade and calibration metrics. Jev-inspired, not affiliated with TypeSafe."
         confidence: high
+    - id: discovery__github__slavabars__decision-cascade__awesome-list__mobinx__awesome-mcp-list
+      discovered_at: "2026-12-21T04:12:57.919Z"
+      source:
+        type: awesome-list
+        name: MobinX/awesome-mcp-list
+        url: https://github.com/mobinx/awesome-mcp-list
+        repository: MobinX/awesome-mcp-list
+      extraction:
+        mode: parsed
+        section_path:
+          - Contributing
+          - 🤖 AI Agents & Frameworks
+        anchor_text: slavabars/decision-cascade
+        extracted_url: https://github.com/slavabars/decision-cascade
+        surrounding_text: "-   **[slavabars/decision-cascade](https://github.com/slavabars/decision-cascade)** [![GitHub stars](https://img.shields.io/github/stars/slavabars/decision-cascade?style=social)](https://github.com/slavabars/decision-cascade): Local MCP server for typed Noul/Choice/Score decisions with calibrated probabilities and a cheap-to-strong cascade."
+        confidence: high
 metadata:
   github:
     stars: null
@@ -86,7 +102,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-12-17T04:13:09.079Z"
+    updated_at: "2026-12-21T04:12:57.920Z"
     cause: null
     next_retry_at: null
   stars:
@@ -95,7 +111,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-17T04:13:14.285Z"
+    updated_at: "2026-12-21T04:13:03.271Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

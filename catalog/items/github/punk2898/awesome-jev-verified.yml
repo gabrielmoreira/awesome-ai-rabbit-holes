@@ -22,6 +22,21 @@ provenance:
         extracted_url: https://github.com/punk2898/awesome-jev-verified
         surrounding_text: "| [awesome-jev-verified](https://github.com/punk2898/awesome-jev-verified) | ★ 2 | JavaScript | 2026-09-23 | CC0 catalog where code entries link to pinned Jev call sites and claims are labeled against a stated verification method. |"
         confidence: high
+    - id: discovery__github__punk2898__awesome-jev-verified__awesome-list__cobanov__awesome-jev
+      discovered_at: "2026-12-21T04:12:57.919Z"
+      source:
+        type: awesome-list
+        name: cobanov/awesome-jev
+        url: https://github.com/cobanov/awesome-jev
+        repository: cobanov/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Related lists
+        anchor_text: awesome-jev-verified
+        extracted_url: https://github.com/punk2898/awesome-jev-verified
+        surrounding_text: "- [awesome-jev-verified](https://github.com/punk2898/awesome-jev-verified) - Every entry pinned to the exact file and line that calls Jev, alongside an independently run 2,390-question benchmark against TypeSafe's own marketing claims."
+        confidence: high
 metadata:
   github:
     stars: 5
@@ -58,7 +73,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.473Z"
+    updated_at: "2026-12-21T04:12:57.921Z"
     cause: null
     next_retry_at: null
   stars:
@@ -67,7 +82,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-17T04:13:14.284Z"
+    updated_at: "2026-12-21T04:13:03.271Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

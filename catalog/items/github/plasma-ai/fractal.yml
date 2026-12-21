@@ -22,6 +22,21 @@ provenance:
         extracted_url: https://github.com/plasma-ai/fractal
         surrounding_text: "- **[fractal](https://github.com/plasma-ai/fractal)** `⭐ 662` — CLI/TUI orchestrator for hierarchical agent loops, with nodes working in their own git worktrees and delegating separable subtasks to child agents. Supports Claude Code, Codex, Grok Build, OpenCode, and Oh My Pi, with configurable caps on iterations, depth, direct children, cost, and time. Apache-2.0."
         confidence: high
+    - id: discovery__github__plasma-ai__fractal__awesome-list__tensorchord__awesome-llmops
+      discovered_at: "2026-12-21T04:12:57.919Z"
+      source:
+        type: awesome-list
+        name: tensorchord/Awesome-LLMOps
+        url: https://github.com/tensorchord/awesome-llmops
+        repository: tensorchord/Awesome-LLMOps
+      extraction:
+        mode: parsed
+        section_path:
+          - Code AI
+        anchor_text: fractal
+        extracted_url: https://github.com/plasma-ai/fractal
+        surrounding_text: "| [fractal](https://github.com/plasma-ai/fractal) | Hierarchical coding-agent orchestrator with recursive delegation, per-node Git worktrees, configurable limits, persistent SQLite state, and live terminal monitoring and steering. | ![GitHub Badge](https://img.shields.io/github/stars/plasma-ai/fractal.svg?style=flat-square) |"
+        confidence: high
 metadata:
   github:
     stars: 780
@@ -58,7 +73,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-08-06T05:06:55.630Z"
+    updated_at: "2026-12-21T04:12:57.921Z"
     cause: null
     next_retry_at: null
   stars:
@@ -67,7 +82,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-17T04:13:14.284Z"
+    updated_at: "2026-12-21T04:13:03.271Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

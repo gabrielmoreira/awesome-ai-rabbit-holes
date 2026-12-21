@@ -1,0 +1,87 @@
+id: github__huytieu__decision-model-leaderboard
+kind: github-repo
+name: huytieu/decision-model-leaderboard
+canonical_url: https://github.com/huytieu/decision-model-leaderboard
+identity:
+  github_repo: huytieu/decision-model-leaderboard
+provenance:
+  discoveries:
+    - id: discovery__github__huytieu__decision-model-leaderboard__awesome-list__mobinx__awesome-mcp-list
+      discovered_at: "2026-12-21T04:12:57.919Z"
+      source:
+        type: awesome-list
+        name: MobinX/awesome-mcp-list
+        url: https://github.com/mobinx/awesome-mcp-list
+        repository: MobinX/awesome-mcp-list
+      extraction:
+        mode: parsed
+        section_path:
+          - Contributing
+          - 💻 Developer Tools
+        anchor_text: huytieu/decision-model-leaderboard
+        extracted_url: https://github.com/huytieu/decision-model-leaderboard
+        surrounding_text: "-   **[huytieu/decision-model-leaderboard](https://github.com/huytieu/decision-model-leaderboard)** [![GitHub stars](https://img.shields.io/github/stars/huytieu/decision-model-leaderboard?style=social)](https://github.com/huytieu/decision-model-leaderboard): Finds the LLM calls in your repo that only pick from a fixed set of answers and recommends cheaper decision models, with measured accuracy, cost and latency."
+        confidence: high
+    - id: discovery__github__huytieu__decision-model-leaderboard__awesome-list__cobanov__awesome-jev
+      discovered_at: "2026-12-21T04:12:57.919Z"
+      source:
+        type: awesome-list
+        name: cobanov/awesome-jev
+        url: https://github.com/cobanov/awesome-jev
+        repository: cobanov/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Evaluation and calibration
+        anchor_text: Decision Model Leaderboard
+        extracted_url: https://github.com/huytieu/decision-model-leaderboard
+        surrounding_text: "- [Decision Model Leaderboard](https://github.com/huytieu/decision-model-leaderboard) - Benchmark that sends Jev 1.14 and three other decision models one typed `Noul`, `Choice` or `Score` question per item on 300 public items (sentiment, NLI, preference, star rating, toxicity); Jev supplies the answer and probabilities, and Python computes accuracy, Brier score and ECE. Results cover one fixed 60-item sample per task."
+        confidence: high
+metadata:
+  github:
+    stars: null
+    forks: null
+    license: null
+    archived: null
+    full_name: null
+    html_url: null
+    created_at: null
+    pushed_at: null
+    description: null
+    homepage: null
+    topics: null
+    last_checked_at: null
+    readme: null
+insights:
+  summary: null
+  why_it_matters: null
+  mental_damage: null
+  tags: []
+  confidence: null
+curation:
+  status: pending
+  reason: null
+  evidence: []
+placement:
+  primary_category: null
+  section: null
+lifecycle:
+  status: curated
+  reason: null
+processing:
+  discover:
+    status: done
+    updated_at: "2026-12-21T04:12:57.921Z"
+    cause: null
+    next_retry_at: null
+  stars:
+    status: pending
+    updated_at: null
+    cause: null
+  categorize:
+    status: skipped
+    updated_at: "2026-12-21T04:13:03.269Z"
+    cause:
+      type: missing_metadata
+      message: Item is not ready for categorization
+    next_retry_at: null

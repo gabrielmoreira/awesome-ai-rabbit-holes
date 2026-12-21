@@ -21,6 +21,21 @@ provenance:
         extracted_url: https://github.com/fox-islam/jevlint
         surrounding_text: "- [**jevlint**](https://github.com/Fox-Islam/jevlint) — A linting tool combining static analysis and Jev queries to help improve... Jev queries"
         confidence: high
+    - id: discovery__github__fox-islam__jevlint__awesome-list__hellogumbo__awesome-jev
+      discovered_at: "2026-12-21T04:12:57.919Z"
+      source:
+        type: awesome-list
+        name: hellogumbo/awesome-jev
+        url: https://github.com/hellogumbo/awesome-jev
+        repository: hellogumbo/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Agent tooling
+        anchor_text: jevlint (Fox-Islam)
+        extracted_url: https://github.com/fox-islam/jevlint
+        surrounding_text: "- [jevlint (Fox-Islam)](https://github.com/Fox-Islam/jevlint) ([site](https://fox-islam.github.io/jevlint/)) - A linting tool combining static analysis and Jev queries to help improve... Jev queries."
+        confidence: high
 metadata:
   github:
     stars: 2
@@ -71,7 +86,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.457Z"
+    updated_at: "2026-12-21T04:12:57.920Z"
     cause: null
     next_retry_at: null
   stars:
@@ -81,7 +96,7 @@ processing:
     next_retry_at: null
   categorize:
     status: skipped
-    updated_at: "2026-12-17T04:13:14.282Z"
+    updated_at: "2026-12-21T04:13:03.268Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization
