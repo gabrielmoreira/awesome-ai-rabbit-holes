@@ -37,6 +37,21 @@ provenance:
         extracted_url: https://github.com/riskaversetech/toolgate
         surrounding_text: "- [toolgate](https://github.com/RiskAverseTech/toolgate) - Open Claude Code PreToolUse and MCP tool-call firewall with static rules, TypeSafe Jev judgments, YAML policy, and a local audit log. [Project guide](community/projects/tools/toolgate.md)."
         confidence: high
+    - id: discovery__github__riskaversetech__toolgate__awesome-list__cobanov__awesome-jev
+      discovered_at: "2026-12-24T04:13:15.291Z"
+      source:
+        type: awesome-list
+        name: cobanov/awesome-jev
+        url: https://github.com/cobanov/awesome-jev
+        repository: cobanov/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Agents, coding, and guardrails
+        anchor_text: toolgate
+        extracted_url: https://github.com/riskaversetech/toolgate
+        surrounding_text: "- [toolgate](https://github.com/RiskAverseTech/toolgate) - Tool-call firewall for Claude Code hooks and MCP servers. Jev answers seven yes/no risk questions per call (destructive, exfiltration, privilege, off-task, secret exposure, constraint violation, unresolved choice) plus an authorization mitigator; deterministic code runs static rules first, maps the probabilities to allow/ask/deny by threshold, fails closed, and tracks write-then-execute across a session. Limitations: hosted model (a redacted copy of each gated call leaves the machine); evaluation sets are small and reviewer-authored."
+        confidence: high
 metadata:
   github:
     stars: 2
@@ -73,7 +88,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.423Z"
+    updated_at: "2026-12-24T04:13:15.293Z"
     cause: null
     next_retry_at: null
   stars:
@@ -82,7 +97,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-21T04:13:03.271Z"
+    updated_at: "2026-12-24T04:13:21.477Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

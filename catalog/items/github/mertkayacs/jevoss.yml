@@ -53,6 +53,21 @@ provenance:
         extracted_url: https://github.com/mertkayacs/jevoss
         surrounding_text: "- [JevOss](https://github.com/mertkayacs/jevoss) - Probe suite for any Jev-API decision model: accuracy, calibration, and adversarial recipes (Jev/Laya/etc.). [Project guide](community/projects/tools/jevoss.md)."
         confidence: high
+    - id: discovery__github__mertkayacs__jevoss__awesome-list__cobanov__awesome-jev
+      discovered_at: "2026-12-24T04:13:15.291Z"
+      source:
+        type: awesome-list
+        name: cobanov/awesome-jev
+        url: https://github.com/cobanov/awesome-jev
+        repository: cobanov/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Evaluation and calibration
+        anchor_text: JevOss
+        extracted_url: https://github.com/mertkayacs/jevoss
+        surrounding_text: "- [JevOss](https://github.com/mertkayacs/jevoss) - Scores any `/v1/systemone` server for accuracy and calibration on 16 suites, runs five probes that change a request in ways that should leave the answer alone, fits temperatures and conformal answer sets on your own labelled data, and compares two recorded runs with paired bootstrap intervals."
+        confidence: high
 metadata:
   github:
     stars: null
@@ -87,7 +102,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-10-26T04:17:03.174Z"
+    updated_at: "2026-12-24T04:13:15.292Z"
     cause: null
     next_retry_at: null
   stars:
@@ -96,7 +111,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-21T04:13:03.270Z"
+    updated_at: "2026-12-24T04:13:21.476Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

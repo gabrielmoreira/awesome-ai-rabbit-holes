@@ -68,6 +68,22 @@ provenance:
         extracted_url: https://github.com/slavabars/decision-cascade
         surrounding_text: "-   **[slavabars/decision-cascade](https://github.com/slavabars/decision-cascade)** [![GitHub stars](https://img.shields.io/github/stars/slavabars/decision-cascade?style=social)](https://github.com/slavabars/decision-cascade): Local MCP server for typed Noul/Choice/Score decisions with calibrated probabilities and a cheap-to-strong cascade."
         confidence: high
+    - id: discovery__github__slavabars__decision-cascade__awesome-list__appitstudio__awesome-jev
+      discovered_at: "2026-12-24T04:13:15.291Z"
+      source:
+        type: awesome-list
+        name: AppitStudio/awesome-jev
+        url: https://github.com/appitstudio/awesome-jev
+        repository: AppitStudio/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Community projects
+          - Developer projects and integrations
+        anchor_text: decision-cascade
+        extracted_url: https://github.com/slavabars/decision-cascade
+        surrounding_text: "- [decision-cascade](https://github.com/slavabars/decision-cascade) - Local open-source decision engine with typed calibrated Noul/Choice/Score outputs, a cheap-to-strong cascade, and a Jev-compatible `/v1/systemone` HTTP server. [Project guide](community/projects/tools/decision-cascade.md)."
+        confidence: high
 metadata:
   github:
     stars: null
@@ -102,7 +118,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-12-21T04:12:57.920Z"
+    updated_at: "2026-12-24T04:13:15.292Z"
     cause: null
     next_retry_at: null
   stars:
@@ -111,7 +127,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-21T04:13:03.271Z"
+    updated_at: "2026-12-24T04:13:21.478Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

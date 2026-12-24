@@ -1,0 +1,87 @@
+id: github__saembit__jevquery
+kind: github-repo
+name: saembit/jevquery
+canonical_url: https://github.com/saembit/jevquery
+identity:
+  github_repo: saembit/jevquery
+provenance:
+  discoveries:
+    - id: discovery__github__saembit__jevquery__awesome-list__yibie__awesome-jev
+      discovered_at: "2026-12-24T04:13:15.291Z"
+      source:
+        type: awesome-list
+        name: yibie/awesome-jev
+        url: https://github.com/yibie/awesome-jev
+        repository: yibie/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Full list
+          - Infra / SDKs / Integrations
+        anchor_text: jevquery
+        extracted_url: https://github.com/saembit/jevquery
+        surrounding_text: "- [jevquery](https://github.com/saembit/jevquery) ![type: library](https://img.shields.io/badge/type-library-4B5563?style=flat-square) ![stars](https://img.shields.io/github/stars/saembit/jevquery?style=flat-square&label=%E2%98%85) - Data tooling: TypeScript library where Jev picks the table as a `Choice`, the filter column, operator, value, sort and limit as `Choice`s over candidates from the sentence, and the returned columns as one `Noul` per column, so code emits a parameterized SELECT or runs the plan through Drizzle or Prisma with Standard Schema validators able to veto a value or the plan."
+        confidence: high
+    - id: discovery__github__saembit__jevquery__awesome-list__cobanov__awesome-jev
+      discovered_at: "2026-12-24T04:13:15.291Z"
+      source:
+        type: awesome-list
+        name: cobanov/awesome-jev
+        url: https://github.com/cobanov/awesome-jev
+        repository: cobanov/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - SDKs and developer tools
+        anchor_text: jevquery
+        extracted_url: https://github.com/saembit/jevquery
+        surrounding_text: "- [jevquery](https://github.com/saembit/jevquery) - TypeScript JevQuery, Jev picks the table, filter, sort and columns from the schema and the plan runs through Drizzle, Prisma or a SQL builder, with Standard Schema hooks for zod and friends."
+        confidence: high
+metadata:
+  github:
+    stars: null
+    forks: null
+    license: null
+    archived: null
+    full_name: null
+    html_url: null
+    created_at: null
+    pushed_at: null
+    description: null
+    homepage: null
+    topics: null
+    last_checked_at: null
+    readme: null
+insights:
+  summary: null
+  why_it_matters: null
+  mental_damage: null
+  tags: []
+  confidence: null
+curation:
+  status: pending
+  reason: null
+  evidence: []
+placement:
+  primary_category: null
+  section: null
+lifecycle:
+  status: curated
+  reason: null
+processing:
+  discover:
+    status: done
+    updated_at: "2026-12-24T04:13:15.293Z"
+    cause: null
+    next_retry_at: null
+  stars:
+    status: pending
+    updated_at: null
+    cause: null
+  categorize:
+    status: skipped
+    updated_at: "2026-12-24T04:13:21.477Z"
+    cause:
+      type: missing_metadata
+      message: Item is not ready for categorization
+    next_retry_at: null

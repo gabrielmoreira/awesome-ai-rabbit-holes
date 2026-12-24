@@ -22,6 +22,21 @@ provenance:
         extracted_url: https://github.com/reticlehq/reticle
         surrounding_text: "| [reticle](https://github.com/reticlehq/reticle) | ★ 828 | TypeScript | 2026-09-24 | Runtime perception layer that gives web and desktop agents Jev-style machine-readable state. |"
         confidence: high
+    - id: discovery__github__reticlehq__reticle__awesome-list__logicrw__awesome-jev-projects
+      discovered_at: "2026-12-24T04:13:15.291Z"
+      source:
+        type: awesome-list
+        name: logicrw/awesome-jev-projects
+        url: https://github.com/logicrw/awesome-jev-projects
+        repository: logicrw/awesome-jev-projects
+      extraction:
+        mode: parsed
+        section_path:
+          - Evaluation & Observability
+        anchor_text: "**reticle**"
+        extracted_url: https://github.com/reticlehq/reticle
+        surrounding_text: "- [**reticle**](https://github.com/reticlehq/reticle) — An end-to-end runtime perception and verification framework for coding agents that drives real apps and supports Jev as the harness driver for non-generative assertions."
+        confidence: high
 metadata:
   github:
     stars: 1142
@@ -58,7 +73,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.474Z"
+    updated_at: "2026-12-24T04:13:15.293Z"
     cause: null
     next_retry_at: null
   stars:
@@ -67,7 +82,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-21T04:13:03.271Z"
+    updated_at: "2026-12-24T04:13:21.477Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

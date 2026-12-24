@@ -1,0 +1,87 @@
+id: github__saembit__jeff-act
+kind: github-repo
+name: saembit/jeff-act
+canonical_url: https://github.com/saembit/jeff-act
+identity:
+  github_repo: saembit/jeff-act
+provenance:
+  discoveries:
+    - id: discovery__github__saembit__jeff-act__awesome-list__yibie__awesome-jev
+      discovered_at: "2026-12-24T04:13:15.291Z"
+      source:
+        type: awesome-list
+        name: yibie/awesome-jev
+        url: https://github.com/yibie/awesome-jev
+        repository: yibie/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Full list
+          - Agent Decisions
+        anchor_text: jeff-act
+        extracted_url: https://github.com/saembit/jeff-act
+        surrounding_text: "- [jeff-act](https://github.com/saembit/jeff-act) ![type: cli](https://img.shields.io/badge/type-cli-4B5563?style=flat-square) ![stars](https://img.shields.io/github/stars/saembit/jeff-act?style=flat-square&label=%E2%98%85) - Automation: Go library and CLI where Jev picks one action from a YAML allowlist as a `Choice` plus none and each argument as a `Choice` over candidates code found first, then a ranked ladder runs the first action that clears its probability floor, required arguments, precondition and risk gate, with arguments passed to shell actions as environment variables and the API key stripped from every child process."
+        confidence: high
+    - id: discovery__github__saembit__jeff-act__awesome-list__cobanov__awesome-jev
+      discovered_at: "2026-12-24T04:13:15.291Z"
+      source:
+        type: awesome-list
+        name: cobanov/awesome-jev
+        url: https://github.com/cobanov/awesome-jev
+        repository: cobanov/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - SDKs and developer tools
+        anchor_text: jeff-act
+        extracted_url: https://github.com/saembit/jeff-act
+        surrounding_text: "- [jeff-act](https://github.com/saembit/jeff-act) - Jev picks an action from a YAML allowlist and each argument from candidates code found, a ranked ladder runs the first one that passes its floor, arguments, precondition and risk gate, and the JevQuery half picks table, filter and columns from a schema so code emits a parameterized SELECT."
+        confidence: high
+metadata:
+  github:
+    stars: null
+    forks: null
+    license: null
+    archived: null
+    full_name: null
+    html_url: null
+    created_at: null
+    pushed_at: null
+    description: null
+    homepage: null
+    topics: null
+    last_checked_at: null
+    readme: null
+insights:
+  summary: null
+  why_it_matters: null
+  mental_damage: null
+  tags: []
+  confidence: null
+curation:
+  status: pending
+  reason: null
+  evidence: []
+placement:
+  primary_category: null
+  section: null
+lifecycle:
+  status: curated
+  reason: null
+processing:
+  discover:
+    status: done
+    updated_at: "2026-12-24T04:13:15.293Z"
+    cause: null
+    next_retry_at: null
+  stars:
+    status: pending
+    updated_at: null
+    cause: null
+  categorize:
+    status: skipped
+    updated_at: "2026-12-24T04:13:21.477Z"
+    cause:
+      type: missing_metadata
+      message: Item is not ready for categorization
+    next_retry_at: null

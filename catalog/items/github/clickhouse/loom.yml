@@ -37,6 +37,22 @@ provenance:
         extracted_url: https://github.com/clickhouse/loom
         surrounding_text: "- **[ClickHouse Loom](https://github.com/ClickHouse/loom)** – Self-hosted MCP server with a code index for coding agents (definitions, callers, change impact, PR history), plus shared long-term memory and document search, stored in ClickHouse."
         confidence: high
+    - id: discovery__github__clickhouse__loom__awesome-list__kyrolabs__awesome-langchain
+      discovered_at: "2026-12-24T04:13:15.291Z"
+      source:
+        type: awesome-list
+        name: kyrolabs/awesome-langchain
+        url: https://github.com/kyrolabs/awesome-langchain
+        repository: kyrolabs/awesome-langchain
+      extraction:
+        mode: parsed
+        section_path:
+          - Tools
+          - Services
+        anchor_text: ClickHouse Loom
+        extracted_url: https://github.com/clickhouse/loom
+        surrounding_text: "- [ClickHouse Loom](https://github.com/ClickHouse/loom): Self-hosted memory and document search server for agents, with LangChain retrievers for Python and LangChain.js. ![GitHub Repo stars](https://img.shields.io/github/stars/ClickHouse/loom?style=social)"
+        confidence: high
 metadata:
   github:
     stars: null
@@ -71,7 +87,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-12-03T04:14:40.120Z"
+    updated_at: "2026-12-24T04:13:15.292Z"
     cause: null
     next_retry_at: null
   stars:
@@ -80,7 +96,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-21T04:13:03.267Z"
+    updated_at: "2026-12-24T04:13:21.472Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization
