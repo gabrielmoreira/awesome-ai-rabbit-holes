@@ -146,7 +146,7 @@ _285 entries in 6 sections, ranked by stars. Each section opens with its top 30;
   `terminal` `cli` `coding-agent` `qwen` `open-source`
   </details>
 - **[Grok Build](https://github.com/xai-org/grok-build)** `⭐ 27.2k` Grok Build [xAI] — xAI's official coding agent harness and TUI; fullscreen, mouse-interactive, and extensible. Apache-2.0.
-- **[happy](https://github.com/slopus/happy)** `⭐ 24k` `updated ≤90d` A mobile and web client for Claude Code and Codex that wraps the CLI to enable remote, encrypted, cross-device control of coding sessions. <details><summary>More about</summary>
+- **[Happy](https://github.com/slopus/happy)** `⭐ 24k` `updated ≤90d` A mobile and web client for Claude Code and Codex that wraps the CLI to enable remote, encrypted, cross-device control of coding sessions. <details><summary>More about</summary>
 
   It lets developers monitor and steer long-running coding agents from their phone with push notifications and end-to-end encryption, removing the desk-tether from agentic workflows.
 

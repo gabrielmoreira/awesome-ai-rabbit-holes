@@ -38,6 +38,22 @@ provenance:
         extracted_url: https://github.com/jcoulaud/shipmail-mcp
         surrounding_text: "- [jcoulaud/shipmail-mcp](https://github.com/jcoulaud/shipmail-mcp) [![jcoulaud/shipmail-mcp MCP server](https://glama.ai/mcp/servers/jcoulaud/shipmail-mcp/badges/score.svg)](https://glama.ai/mcp/servers/jcoulaud/shipmail-mcp) 📇 ☁️ - Business email MCP server for AI agents. Manage custom-domain mailboxes, read and send messages, draft replies, inspect threads, and automate Shipmail REST API/webhook workflows."
         confidence: high
+    - id: discovery__github__shipmail-to__shipmail-mcp__awesome-list__mobinx__awesome-mcp-list
+      discovered_at: "2026-12-28T04:14:32.276Z"
+      source:
+        type: awesome-list
+        name: MobinX/awesome-mcp-list
+        url: https://github.com/mobinx/awesome-mcp-list
+        repository: MobinX/awesome-mcp-list
+      extraction:
+        mode: parsed
+        section_path:
+          - Contributing
+          - 💬 Communication
+        anchor_text: shipmail-to/shipmail-mcp
+        extracted_url: https://github.com/shipmail-to/shipmail-mcp
+        surrounding_text: "-   **[shipmail-to/shipmail-mcp](https://github.com/shipmail-to/shipmail-mcp)** [![GitHub stars](https://img.shields.io/github/stars/shipmail-to/shipmail-mcp?style=social)](https://github.com/shipmail-to/shipmail-mcp): Official Shipmail server for business email on your own domain: read, search, send and reply, and manage domains, mailboxes, inbox rules, calendars, newsletters and webhooks."
+        confidence: high
 metadata:
   github:
     stars: 1
@@ -95,7 +111,7 @@ lifecycle:
 processing:
   categorize:
     status: skipped
-    updated_at: "2026-12-24T04:13:21.478Z"
+    updated_at: "2026-12-28T04:14:39.974Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization
@@ -105,7 +121,7 @@ processing:
     next_retry_at: null
   discover:
     status: done
-    updated_at: "2026-08-10T04:35:51.196Z"
+    updated_at: "2026-12-28T04:14:32.279Z"
     cause: null
     next_retry_at: null
   stars:

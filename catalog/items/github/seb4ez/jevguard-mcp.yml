@@ -21,6 +21,21 @@ provenance:
         extracted_url: https://github.com/seb4ez/jevguard-mcp
         surrounding_text: "- [jevguard-mcp](https://github.com/seb4ez/jevguard-mcp) - Zero-dependency MCP server and Python runtime where Jev evaluates shell command safety, code patch regression risk, and discrete decision certainty, with local SQLite WAL caching and automatic closed-world escape injection."
         confidence: high
+    - id: discovery__github__seb4ez__jevguard-mcp__awesome-list__hellogumbo__awesome-jev
+      discovered_at: "2026-12-28T04:14:32.276Z"
+      source:
+        type: awesome-list
+        name: hellogumbo/awesome-jev
+        url: https://github.com/hellogumbo/awesome-jev
+        repository: hellogumbo/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Benchmarks & research
+        anchor_text: jevguard-mcp
+        extracted_url: https://github.com/seb4ez/jevguard-mcp
+        surrounding_text: "- [jevguard-mcp](https://github.com/seb4ez/jevguard-mcp) ([site](https://pypi.org/project/jevguard-mcp/)) - Zero-dependency MCP server for deterministic caching and calibration across TypeSafe Jev, Google Gemini Decisions, and SubQ Snap."
+        confidence: high
 metadata:
   github:
     stars: 0
@@ -57,7 +72,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.476Z"
+    updated_at: "2026-12-28T04:14:32.279Z"
     cause: null
     next_retry_at: null
   stars:
@@ -66,7 +81,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-24T04:13:21.477Z"
+    updated_at: "2026-12-28T04:14:39.973Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

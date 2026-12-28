@@ -1,0 +1,87 @@
+id: github__bojieli__context-shield
+kind: github-repo
+name: bojieli/context-shield
+canonical_url: https://github.com/bojieli/context-shield
+identity:
+  github_repo: bojieli/context-shield
+provenance:
+  discoveries:
+    - id: discovery__github__bojieli__context-shield__awesome-list__hellogumbo__awesome-jev
+      discovered_at: "2026-12-28T04:14:32.276Z"
+      source:
+        type: awesome-list
+        name: hellogumbo/awesome-jev
+        url: https://github.com/hellogumbo/awesome-jev
+        repository: hellogumbo/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Agent tooling
+        anchor_text: context-shield
+        extracted_url: https://github.com/bojieli/context-shield
+        surrounding_text: "- [context-shield](https://github.com/bojieli/context-shield) - Screen tool output and subagent replies in Codex CLI and Claude Code with TypeSafe Jev."
+        confidence: high
+    - id: discovery__github__bojieli__context-shield__awesome-list__appitstudio__awesome-jev
+      discovered_at: "2026-12-28T04:14:32.276Z"
+      source:
+        type: awesome-list
+        name: AppitStudio/awesome-jev
+        url: https://github.com/appitstudio/awesome-jev
+        repository: AppitStudio/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Community projects
+          - Developer projects and integrations
+        anchor_text: Context Shield
+        extracted_url: https://github.com/bojieli/context-shield
+        surrounding_text: "- [Context Shield](https://github.com/bojieli/context-shield) - Hook for Claude Code and Codex CLI that has TypeSafe Jev judge tool output and subagent replies against a policy before they reach the main agent, replacing matches with a short notice or asking the subagent to revise. [Project guide](community/projects/tools/context-shield.md)."
+        confidence: high
+metadata:
+  github:
+    stars: null
+    forks: null
+    license: null
+    archived: null
+    full_name: null
+    html_url: null
+    created_at: null
+    pushed_at: null
+    description: null
+    homepage: null
+    topics: null
+    last_checked_at: null
+    readme: null
+insights:
+  summary: null
+  why_it_matters: null
+  mental_damage: null
+  tags: []
+  confidence: null
+curation:
+  status: pending
+  reason: null
+  evidence: []
+placement:
+  primary_category: null
+  section: null
+lifecycle:
+  status: curated
+  reason: null
+processing:
+  discover:
+    status: done
+    updated_at: "2026-12-28T04:14:32.278Z"
+    cause: null
+    next_retry_at: null
+  stars:
+    status: pending
+    updated_at: null
+    cause: null
+  categorize:
+    status: skipped
+    updated_at: "2026-12-28T04:14:39.967Z"
+    cause:
+      type: missing_metadata
+      message: Item is not ready for categorization
+    next_retry_at: null

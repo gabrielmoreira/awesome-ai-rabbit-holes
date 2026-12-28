@@ -1,0 +1,87 @@
+id: github__skymanbp__codeeraser
+kind: github-repo
+name: skymanbp/codeeraser
+canonical_url: https://github.com/skymanbp/codeeraser
+identity:
+  github_repo: skymanbp/codeeraser
+provenance:
+  discoveries:
+    - id: discovery__github__skymanbp__codeeraser__awesome-list__punkpeye__awesome-mcp-servers
+      discovered_at: "2026-12-28T04:14:32.276Z"
+      source:
+        type: awesome-list
+        name: punkpeye/awesome-mcp-servers
+        url: https://github.com/punkpeye/awesome-mcp-servers
+        repository: punkpeye/awesome-mcp-servers
+      extraction:
+        mode: parsed
+        section_path:
+          - Server Implementations
+          - 💻 <a name="developer-tools"></a>Developer Tools
+        anchor_text: skymanbp/CodeEraser
+        extracted_url: https://github.com/skymanbp/codeeraser
+        surrounding_text: "- [skymanbp/CodeEraser](https://github.com/skymanbp/CodeEraser) [![skymanbp/CodeEraser MCP server](https://glama.ai/mcp/servers/skymanbp/CodeEraser/badges/score.svg)](https://glama.ai/mcp/servers/skymanbp/CodeEraser) 🏠 🍎 🪟 🐧 - Scans a repository for dead code, duplication, churn and structure and erases what the scan found, with a log of every erasure; the judgments come from a local core binary, not an LLM."
+        confidence: high
+    - id: discovery__github__skymanbp__codeeraser__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-12-28T04:14:32.276Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - Code Review and Refactoring
+        anchor_text: CodeEraser
+        extracted_url: https://github.com/skymanbp/codeeraser
+        surrounding_text: "- **[CodeEraser](https://github.com/skymanbp/CodeEraser)** – Refuses the duplicate write before it reaches disk and gates the turn, the commit and the merge against LLM-induced code and document entropy: clone blocks, duplicated docs, dead code, file growth; CLI, GUI, Claude Code plugin with read-only MCP tools; no model in the loop."
+        confidence: high
+metadata:
+  github:
+    stars: null
+    forks: null
+    license: null
+    archived: null
+    full_name: null
+    html_url: null
+    created_at: null
+    pushed_at: null
+    description: null
+    homepage: null
+    topics: null
+    last_checked_at: null
+    readme: null
+insights:
+  summary: null
+  why_it_matters: null
+  mental_damage: null
+  tags: []
+  confidence: null
+curation:
+  status: pending
+  reason: null
+  evidence: []
+placement:
+  primary_category: null
+  section: null
+lifecycle:
+  status: curated
+  reason: null
+processing:
+  discover:
+    status: done
+    updated_at: "2026-12-28T04:14:32.279Z"
+    cause: null
+    next_retry_at: null
+  stars:
+    status: pending
+    updated_at: null
+    cause: null
+  categorize:
+    status: skipped
+    updated_at: "2026-12-28T04:14:39.974Z"
+    cause:
+      type: missing_metadata
+      message: Item is not ready for categorization
+    next_retry_at: null

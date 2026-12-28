@@ -53,6 +53,21 @@ provenance:
         extracted_url: https://github.com/feiliuem/open-medical-jev
         surrounding_text: "- [Open Medical Jev](https://github.com/FeiLiuEM/open-medical-jev) ![stars](https://img.shields.io/github/stars/FeiLiuEM/open-medical-jev?style=flat-square&label=%E2%98%85) - Medical evaluation: two frozen local readers answer one Noul-style yes/no probability per exam option, a fit-free router auto-releases items above the combined-confidence gate and escalates the rest, and a split-conformal candidate set bounds the error - landing within 2 points of hosted Jev on three 600-item national licensing exams with no fine-tuning, no distillation and no corpus."
         confidence: high
+    - id: discovery__github__feiliuem__open-medical-jev__awesome-list__hellogumbo__awesome-jev
+      discovered_at: "2026-12-28T04:14:32.276Z"
+      source:
+        type: awesome-list
+        name: hellogumbo/awesome-jev
+        url: https://github.com/hellogumbo/awesome-jev
+        repository: hellogumbo/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Benchmarks & research
+        anchor_text: open-medical-jev
+        extracted_url: https://github.com/feiliuem/open-medical-jev
+        surrounding_text: "- [open-medical-jev](https://github.com/FeiLiuEM/open-medical-jev) - High-performance, high-precision, locally-fast-deployed Jev-class medical decision service on national medical exams — four readings, one routed decision, zero training."
+        confidence: high
 metadata:
   github:
     stars: 38
@@ -100,7 +115,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.395Z"
+    updated_at: "2026-12-28T04:14:32.278Z"
     cause: null
     next_retry_at: null
   stars:
@@ -110,7 +125,7 @@ processing:
     next_retry_at: null
   categorize:
     status: skipped
-    updated_at: "2026-12-24T04:13:21.473Z"
+    updated_at: "2026-12-28T04:14:39.968Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

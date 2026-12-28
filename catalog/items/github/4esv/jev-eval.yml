@@ -36,6 +36,21 @@ provenance:
         extracted_url: https://github.com/4esv/jev-eval
         surrounding_text: "- [jev-eval](https://github.com/4esv/jev-eval) - Independent Jev versus GPT-5.6 Terra comparison on three labeled classification tasks, reporting accuracy, calibration, latency, and cost."
         confidence: high
+    - id: discovery__github__4esv__jev-eval__awesome-list__hellogumbo__awesome-jev
+      discovered_at: "2026-12-28T04:14:32.276Z"
+      source:
+        type: awesome-list
+        name: hellogumbo/awesome-jev
+        url: https://github.com/hellogumbo/awesome-jev
+        repository: hellogumbo/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Benchmarks & research
+        anchor_text: jev-eval
+        extracted_url: https://github.com/4esv/jev-eval
+        surrounding_text: "- [jev-eval](https://github.com/4esv/jev-eval) ([site](https://aesv.io/jev-eval)) - Benchmark TypeSafe Jev against any OpenRouter model on your own data."
+        confidence: high
 metadata:
   github:
     stars: 1
@@ -79,7 +94,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.408Z"
+    updated_at: "2026-12-28T04:14:32.278Z"
     cause: null
     next_retry_at: null
   stars:
