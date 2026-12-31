@@ -407,7 +407,7 @@ _167 entries in 5 sections, ranked by stars. Each section opens with its top 30;
   `ai-agent-safety` `guardrails` `policy-enforcement`
   </details>
 - **[Agent Chaperone](https://github.com/agent-chaperone/agent-chaperone)** `⭐ 21` `updated ≤30d` Screens an AI agent's tool calls before they run and tool results before the agent reads them. An MCP proxy plus a hooks adapter for a client's built-in tools.
-- **[sunglasses-dev/sunglasses](https://github.com/sunglasses-dev/sunglasses)** `⭐ 8` sunglasses-dev/sunglasses : Local input firewall for AI agents whose scan_text and scan_file tools check text and files for prompt injection, credential leaks and data exfiltration with 1,554 patterns across 118 categories, installed with pip install sunglasses and run with python -m sunglasses.mcp.
+- **[Sunglasses](https://github.com/sunglasses-dev/sunglasses)** `⭐ 8` sunglasses-dev/sunglasses : Local input firewall for AI agents whose scan_text and scan_file tools check text and files for prompt injection, credential leaks and data exfiltration with 1,554 patterns across 118 categories, installed with pip install sunglasses and run with python -m sunglasses.mcp.
 - **[Pattyboi101/indiestack](https://github.com/pattyboi101/indiestack)** `⭐ 4` `updated ≤180d` A dependency guardrail and tool curation platform for AI coding agents that validates packages, catches hallucinations, and provides compatibility data across 6,500+ developer tools via an MCP server, CLI, and web interface. <details><summary>More about</summary>
 
   It prevents AI agents from confidently installing hallucinated or typosquatted packages by validating dependencies and mapping real-world compatibility before code is generated.

@@ -22,6 +22,21 @@ provenance:
         extracted_url: https://github.com/sunglasses-dev/sunglasses
         surrounding_text: "-   **[sunglasses-dev/sunglasses](https://github.com/sunglasses-dev/sunglasses)** [![GitHub stars](https://img.shields.io/github/stars/sunglasses-dev/sunglasses?style=social)](https://github.com/sunglasses-dev/sunglasses): Local input firewall for AI agents whose `scan_text` and `scan_file` tools check text and files for prompt injection, credential leaks and data exfiltration with 1,554 patterns across 118 categories, installed with `pip install sunglasses` and run with `python -m sunglasses.mcp`."
         confidence: high
+    - id: discovery__github__sunglasses-dev__sunglasses__awesome-list__ai-for-developers__awesome-ai-coding-tools
+      discovered_at: "2026-12-31T04:14:18.576Z"
+      source:
+        type: awesome-list
+        name: ai-for-developers/awesome-ai-coding-tools
+        url: https://github.com/ai-for-developers/awesome-ai-coding-tools
+        repository: ai-for-developers/awesome-ai-coding-tools
+      extraction:
+        mode: parsed
+        section_path:
+          - Security
+        anchor_text: Sunglasses
+        extracted_url: https://github.com/sunglasses-dev/sunglasses
+        surrounding_text: "- **[Sunglasses](https://github.com/sunglasses-dev/sunglasses)** – Local scanner with a Claude Code PreToolUse hook that blocks credential paths and policy violations before a tool runs, and scans text and files for prompt injection with 1,554 patterns across 118 categories."
+        confidence: high
 metadata:
   github:
     stars: 8
@@ -58,7 +73,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.479Z"
+    updated_at: "2026-12-31T04:14:18.577Z"
     cause: null
     next_retry_at: null
   stars:
@@ -67,7 +82,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-28T04:14:39.974Z"
+    updated_at: "2026-12-31T04:14:25.081Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

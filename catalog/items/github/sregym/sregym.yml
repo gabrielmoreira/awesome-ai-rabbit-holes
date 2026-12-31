@@ -22,6 +22,22 @@ provenance:
         extracted_url: https://github.com/sregym/sregym
         surrounding_text: "| [SREGym](https://github.com/SREGym/SREGym) | ★ 295 | Python | 2026-09-23 | When enabled for Codex runs, Jev reviews diagnostic tests and incident-resolution submissions from the supplied evidence. |"
         confidence: high
+    - id: discovery__github__sregym__sregym__awesome-list__yibie__awesome-jev
+      discovered_at: "2026-12-31T04:14:18.576Z"
+      source:
+        type: awesome-list
+        name: yibie/awesome-jev
+        url: https://github.com/yibie/awesome-jev
+        repository: yibie/awesome-jev
+      extraction:
+        mode: scraped
+        section_path:
+          - Full list
+          - Classification & Routing
+        anchor_text: Jev-driven SRE diagnosis
+        extracted_url: https://sregym.com/blog/jev-driven-sre-diagnosis
+        surrounding_text: "- [Jev-driven SRE diagnosis](https://www.sregym.com/blog/jev-driven-sre-diagnosis) - Incident diagnosis: runs with no LLM agent at all, collecting Kubernetes evidence for Jev to pick a root cause and its supporting observations, and passes 80 of 105 diagnoses across 21 faults at a median of 14.6 seconds."
+        confidence: high
 metadata:
   github:
     stars: null
@@ -59,7 +75,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.478Z"
+    updated_at: "2026-12-31T04:14:18.577Z"
     cause: null
     next_retry_at: null
   stars:
@@ -68,7 +84,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-28T04:14:39.974Z"
+    updated_at: "2026-12-31T04:14:25.081Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

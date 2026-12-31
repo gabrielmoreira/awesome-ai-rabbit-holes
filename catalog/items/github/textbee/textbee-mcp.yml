@@ -22,6 +22,22 @@ provenance:
         extracted_url: https://github.com/textbee/textbee-mcp
         surrounding_text: "- [textbee/textbee-mcp](https://github.com/textbee/textbee-mcp) [![textbee/textbee-mcp MCP server](https://glama.ai/mcp/servers/textbee/textbee-mcp/badges/score.svg)](https://glama.ai/mcp/servers/textbee/textbee-mcp) 📇 🏠 ☁️ 🍎 🪟 🐧 - Send and read SMS through your own Android phone via textbee, the open-source SMS gateway, including replies, codes and delivery status."
         confidence: high
+    - id: discovery__github__textbee__textbee-mcp__awesome-list__mobinx__awesome-mcp-list
+      discovered_at: "2026-12-31T04:14:18.576Z"
+      source:
+        type: awesome-list
+        name: MobinX/awesome-mcp-list
+        url: https://github.com/mobinx/awesome-mcp-list
+        repository: MobinX/awesome-mcp-list
+      extraction:
+        mode: parsed
+        section_path:
+          - Contributing
+          - 💬 Communication
+        anchor_text: textbee/textbee-mcp
+        extracted_url: https://github.com/textbee/textbee-mcp
+        surrounding_text: "-   **[textbee/textbee-mcp](https://github.com/textbee/textbee-mcp)** [![GitHub stars](https://img.shields.io/github/stars/textbee/textbee-mcp?style=social)](https://github.com/textbee/textbee-mcp): Sends and reads SMS through your own Android phone, waits for replies and checks delivery, as a hosted remote server with OAuth or a local stdio server."
+        confidence: high
 metadata:
   github:
     stars: 1
@@ -58,7 +74,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.480Z"
+    updated_at: "2026-12-31T04:14:18.578Z"
     cause: null
     next_retry_at: null
   stars:
@@ -67,7 +83,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-28T04:14:39.974Z"
+    updated_at: "2026-12-31T04:14:25.082Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization

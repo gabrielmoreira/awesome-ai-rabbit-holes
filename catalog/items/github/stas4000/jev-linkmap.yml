@@ -21,6 +21,21 @@ provenance:
         extracted_url: https://github.com/stas4000/jev-linkmap
         surrounding_text: "- [**jev-linkmap**](https://github.com/stas4000/jev-linkmap) — Site: www.bles-software.com, 566 pages, 8,460 link decisions (15 candidate targets per page). Run on 19 Sep 2026. Every number below is from the run files in \\`out/\\` and \\`runs/\\`."
         confidence: high
+    - id: discovery__github__stas4000__jev-linkmap__awesome-list__hellogumbo__awesome-jev
+      discovered_at: "2026-12-31T04:14:18.576Z"
+      source:
+        type: awesome-list
+        name: hellogumbo/awesome-jev
+        url: https://github.com/hellogumbo/awesome-jev
+        repository: hellogumbo/awesome-jev
+      extraction:
+        mode: parsed
+        section_path:
+          - Demos & playgrounds
+        anchor_text: jev-linkmap
+        extracted_url: https://github.com/stas4000/jev-linkmap
+        surrounding_text: "- [jev-linkmap](https://github.com/stas4000/jev-linkmap) ([site](https://stas4000.github.io/jev-linkmap/)) - Rebuild a site's internal link map in seconds with Jev, race Claude Opus 5 on the same queue, and let a deep model rewrite the rubric from the disagreements."
+        confidence: high
 metadata:
   github:
     stars: 22
@@ -57,7 +72,7 @@ lifecycle:
 processing:
   discover:
     status: done
-    updated_at: "2026-09-29T13:07:10.478Z"
+    updated_at: "2026-12-31T04:14:18.577Z"
     cause: null
     next_retry_at: null
   stars:
@@ -66,7 +81,7 @@ processing:
     cause: null
   categorize:
     status: skipped
-    updated_at: "2026-12-28T04:14:39.974Z"
+    updated_at: "2026-12-31T04:14:25.081Z"
     cause:
       type: missing_metadata
       message: Item is not ready for categorization
